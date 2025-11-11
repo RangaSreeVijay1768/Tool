@@ -1,0 +1,15 @@
+format: "LCF-2.0-project-table"
+package: "ir_kavach"
+project: "chakeri_station"
+descr: "The input LCF tables."
+
+tables:
+  -
+    type: t_isolation_point_normal
+    rows: []
+  -
+    type: t_isolation_point_reverse
+    rows: []
+  -
+    type: t_main_route_overlap
+    rows: []

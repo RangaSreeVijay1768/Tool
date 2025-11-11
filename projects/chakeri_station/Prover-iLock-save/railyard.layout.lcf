@@ -1,0 +1,1242 @@
+
+format: "LCF-2.0-project-data"
+package: "ir_kavach"
+project: "Chakeri station"
+nodes:
+  - {id: "@100", node-type: "SwitchNode"}
+  - {id: "@103", node-type: "PassageNode"}
+  - {id: "@105", node-type: "EndNode"}
+  - {id: "@107", node-type: "PassageNode"}
+  - {id: "@108", node-type: "PassageNode"}
+  - {id: "@110", node-type: "SwitchNode"}
+  - {id: "@113", node-type: "SwitchNode"}
+  - {id: "@116", node-type: "PassageNode"}
+  - {id: "@118", node-type: "PassageNode"}
+  - {id: "@120", node-type: "PassageNode"}
+  - {id: "@122", node-type: "PassageNode"}
+  - {id: "@124", node-type: "PassageNode"}
+  - {id: "@126", node-type: "PassageNode"}
+  - {id: "@129", node-type: "PassageNode"}
+  - {id: "@132", node-type: "PassageNode"}
+  - {id: "@135", node-type: "PassageNode"}
+  - {id: "@138", node-type: "PassageNode"}
+  - {id: "@141", node-type: "PassageNode"}
+  - {id: "@144", node-type: "PassageNode"}
+  - {id: "@147", node-type: "PassageNode"}
+  - {id: "@150", node-type: "PassageNode"}
+  - {id: "@153", node-type: "PassageNode"}
+  - {id: "@156", node-type: "PassageNode"}
+  - {id: "@159", node-type: "PassageNode"}
+  - {id: "@162", node-type: "PassageNode"}
+  - {id: "@165", node-type: "PassageNode"}
+  - {id: "@168", node-type: "PassageNode"}
+  - {id: "@171", node-type: "PassageNode"}
+  - {id: "@174", node-type: "PassageNode"}
+  - {id: "@177", node-type: "PassageNode"}
+  - {id: "@18", node-type: "PassageNode"}
+  - {id: "@183", node-type: "PassageNode"}
+  - {id: "@186", node-type: "PassageNode"}
+  - {id: "@189", node-type: "PassageNode"}
+  - {id: "@192", node-type: "PassageNode"}
+  - {id: "@195", node-type: "PassageNode"}
+  - {id: "@198", node-type: "PassageNode"}
+  - {id: "@201", node-type: "EndNode"}
+  - {id: "@202", node-type: "EndNode"}
+  - {id: "@204", node-type: "EndNode"}
+  - {id: "@205", node-type: "PassageNode"}
+  - {id: "@207", node-type: "EndNode"}
+  - {id: "@209", node-type: "PassageNode"}
+  - {id: "@210", node-type: "PassageNode"}
+  - {id: "@212", node-type: "SwitchNode"}
+  - {id: "@216", node-type: "SwitchNode"}
+  - {id: "@22", node-type: "PassageNode"}
+  - {id: "@220", node-type: "PassageNode"}
+  - {id: "@221", node-type: "PassageNode"}
+  - {id: "@223", node-type: "PassageNode"}
+  - {id: "@227", node-type: "SwitchNode"}
+  - {id: "@231", node-type: "PassageNode"}
+  - {id: "@234", node-type: "PassageNode"}
+  - {id: "@237", node-type: "PassageNode"}
+  - {id: "@240", node-type: "PassageNode"}
+  - {id: "@243", node-type: "PassageNode"}
+  - {id: "@244", node-type: "PassageNode"}
+  - {id: "@246", node-type: "SwitchNode"}
+  - {id: "@250", node-type: "SwitchNode"}
+  - {id: "@254", node-type: "PassageNode"}
+  - {id: "@257", node-type: "PassageNode"}
+  - {id: "@260", node-type: "PassageNode"}
+  - {id: "@263", node-type: "PassageNode"}
+  - {id: "@264", node-type: "PassageNode"}
+  - {id: "@266", node-type: "SwitchNode"}
+  - {id: "@270", node-type: "SwitchNode"}
+  - {id: "@274", node-type: "PassageNode"}
+  - {id: "@285", node-type: "PassageNode"}
+  - {id: "@289", node-type: "PassageNode"}
+  - {id: "@290", node-type: "PassageNode"}
+  - {id: "@292", node-type: "SwitchNode"}
+  - {id: "@296", node-type: "SwitchNode"}
+  - {id: "@30", node-type: "PassageNode"}
+  - {id: "@300", node-type: "PassageNode"}
+  - {id: "@303", node-type: "PassageNode"}
+  - {id: "@306", node-type: "PassageNode"}
+  - {id: "@312", node-type: "PassageNode"}
+  - {id: "@314", node-type: "EndNode"}
+  - {id: "@317", node-type: "PassageNode"}
+  - {id: "@32", node-type: "SwitchNode"}
+  - {id: "@332", node-type: "PassageNode"}
+  - {id: "@345", node-type: "PassageNode"}
+  - {id: "@350", node-type: "PassageNode"}
+  - {id: "@351", node-type: "PassageNode"}
+  - {id: "@355", node-type: "PassageNode"}
+  - {id: "@36", node-type: "PassageNode"}
+  - {id: "@361", node-type: "PassageNode"}
+  - {id: "@363", node-type: "PassageNode"}
+  - {id: "@365", node-type: "PassageNode"}
+  - {id: "@366", node-type: "PassageNode"}
+  - {id: "@369", node-type: "PassageNode"}
+  - {id: "@371", node-type: "PassageNode"}
+  - {id: "@373", node-type: "PassageNode"}
+  - {id: "@376", node-type: "PassageNode"}
+  - {id: "@39", node-type: "EndNode"}
+  - {id: "@390", node-type: "PassageNode"}
+  - {id: "@392", node-type: "PassageNode"}
+  - {id: "@396", node-type: "PassageNode"}
+  - {id: "@398", node-type: "PassageNode"}
+  - {id: "@402", node-type: "PassageNode"}
+  - {id: "@41", node-type: "SwitchNode"}
+  - {id: "@413", node-type: "PassageNode"}
+  - {id: "@415", node-type: "EndNode"}
+  - {id: "@417", node-type: "EndNode"}
+  - {id: "@419", node-type: "PassageNode"}
+  - {id: "@422", node-type: "PassageNode"}
+  - {id: "@426", node-type: "PassageNode"}
+  - {id: "@429", node-type: "PassageNode"}
+  - {id: "@432", node-type: "PassageNode"}
+  - {id: "@435", node-type: "PassageNode"}
+  - {id: "@438", node-type: "PassageNode"}
+  - {id: "@441", node-type: "PassageNode"}
+  - {id: "@447", node-type: "PassageNode"}
+  - {id: "@449", node-type: "PassageNode"}
+  - {id: "@451", node-type: "PassageNode"}
+  - {id: "@454", node-type: "EndNode"}
+  - {id: "@456", node-type: "PassageNode"}
+  - {id: "@459", node-type: "PassageNode"}
+  - {id: "@462", node-type: "PassageNode"}
+  - {id: "@465", node-type: "PassageNode"}
+  - {id: "@467", node-type: "EndNode"}
+  - {id: "@469", node-type: "PassageNode"}
+  - {id: "@472", node-type: "PassageNode"}
+  - {id: "@476", node-type: "PassageNode"}
+  - {id: "@479", node-type: "PassageNode"}
+  - {id: "@48", node-type: "PassageNode"}
+  - {id: "@482", node-type: "PassageNode"}
+  - {id: "@493", node-type: "PassageNode"}
+  - {id: "@502", node-type: "PassageNode"}
+  - {id: "@504", node-type: "PassageNode"}
+  - {id: "@505", node-type: "PassageNode"}
+  - {id: "@507", node-type: "PassageNode"}
+  - {id: "@509", node-type: "PassageNode"}
+  - {id: "@51", node-type: "PassageNode"}
+  - {id: "@511", node-type: "PassageNode"}
+  - {id: "@513", node-type: "EndNode"}
+  - {id: "@515", node-type: "PassageNode"}
+  - {id: "@517", node-type: "PassageNode"}
+  - {id: "@519", node-type: "EndNode"}
+  - {id: "@52", node-type: "PassageNode"}
+  - {id: "@521", node-type: "PassageNode"}
+  - {id: "@54", node-type: "PassageNode"}
+  - {id: "@60", node-type: "PassageNode"}
+  - {id: "@64", node-type: "SwitchNode"}
+  - {id: "@66", node-type: "PassageNode"}
+  - {id: "@68", node-type: "PassageNode"}
+  - {id: "@69", node-type: "PassageNode"}
+  - {id: "@7", node-type: "PassageNode"}
+  - {id: "@71", node-type: "PassageNode"}
+  - {id: "@73", node-type: "SwitchNode"}
+  - {id: "@77", node-type: "EndNode"}
+  - {id: "@79", node-type: "PassageNode"}
+  - {id: "@81", node-type: "PassageNode"}
+  - {id: "@83", node-type: "PassageNode"}
+  - {id: "@84", node-type: "PassageNode"}
+  - {id: "@86", node-type: "PassageNode"}
+  - {id: "@89", node-type: "PassageNode"}
+  - {id: "@91", node-type: "PassageNode"}
+  - {id: "@95", node-type: "EndNode"}
+  - {id: "@96", node-type: "PassageNode"}
+  - {id: "@98", node-type: "SwitchNode"}
+edges:
+  -
+    id: "@101"
+    edge: [["@100", 1], ["@95", 0]]
+  -
+    id: "@102"
+    edge: [["@100", 2], ["@312", 0]]
+  -
+    id: "@104"
+    edge: [["@103", 0], ["@110", 1]]
+  -
+    id: "@106"
+    edge: [["@105", 0], ["@103", 1]]
+  -
+    id: "@109"
+    edge: [["@107", 0], ["@124", 0]]
+  -
+    id: "@111"
+    edge: [["@110", 0], ["@122", 0]]
+  -
+    id: "@112"
+    edge: [["@108", 1], ["@110", 2]]
+  -
+    id: "@114"
+    edge: [["@113", 1], ["@120", 0]]
+  -
+    id: "@115"
+    edge: [["@113", 2], ["@107", 1]]
+  -
+    id: "@117"
+    edge: [["@116", 1], ["@113", 0]]
+  -
+    id: "@119"
+    edge: [["@118", 1], ["@502", 0]]
+  -
+    id: "@121"
+    edge: [["@120", 1], ["@366", 0]]
+  -
+    id: "@123"
+    edge: [["@122", 1], ["@369", 0]]
+  -
+    id: "@125"
+    edge: [["@124", 1], ["@108", 0]]
+  -
+    id: "@127"
+    edge: [["@126", 1], ["@363", 0]]
+  -
+    id: "@130"
+    edge: [["@129", 1], ["@192", 0]]
+  -
+    id: "@133"
+    edge: [["@132", 1], ["@144", 0]]
+  -
+    id: "@136"
+    edge: [["@135", 1], ["@332", 0]]
+  -
+    id: "@139"
+    edge: [["@138", 1], ["@132", 0]]
+  -
+    id: "@142"
+    edge: [["@141", 1], ["@135", 0]]
+  -
+    id: "@145"
+    edge: [["@144", 1], ["@306", 0]]
+  -
+    id: "@148"
+    edge: [["@147", 1], ["@250", 0]]
+  -
+    id: "@151"
+    edge: [["@150", 1], ["@98", 2]]
+  -
+    id: "@154"
+    edge: [["@153", 1], ["@266", 2]]
+  -
+    id: "@157"
+    edge: [["@156", 1], ["@159", 0]]
+  -
+    id: "@160"
+    edge: [["@159", 1], ["@292", 2]]
+  -
+    id: "@163"
+    edge: [["@162", 1], ["@32", 1]]
+  -
+    id: "@166"
+    edge: [["@165", 1], ["@296", 0]]
+  -
+    id: "@169"
+    edge: [["@168", 1], ["@177", 0]]
+  -
+    id: "@172"
+    edge: [["@171", 1], ["@303", 0]]
+  -
+    id: "@175"
+    edge: [["@174", 1], ["@22", 0]]
+  -
+    id: "@178"
+    edge: [["@177", 1], ["@413", 0]]
+  -
+    id: "@184"
+    edge: [["@183", 1], ["@189", 0]]
+  -
+    id: "@187"
+    edge: [["@186", 1], ["@195", 0]]
+  -
+    id: "@19"
+    edge: [["@91", 0], ["@129", 0]]
+  -
+    id: "@190"
+    edge: [["@189", 1], ["@390", 0]]
+  -
+    id: "@193"
+    edge: [["@192", 1], ["@509", 0]]
+  -
+    id: "@196"
+    edge: [["@195", 1], ["@505", 0]]
+  -
+    id: "@199"
+    edge: [["@198", 1], ["@398", 0]]
+  -
+    id: "@2"
+    edge: [["@456", 1], ["@183", 0]]
+  -
+    id: "@203"
+    edge: [["@201", 0], ["@355", 0]]
+  -
+    id: "@206"
+    edge: [["@205", 0], ["@204", 0]]
+  -
+    id: "@208"
+    edge: [["@207", 0], ["@212", 1]]
+  -
+    id: "@211"
+    edge: [["@209", 0], ["@210", 0]]
+  -
+    id: "@213"
+    edge: [["@212", 0], ["@205", 1]]
+  -
+    id: "@214"
+    edge: [["@210", 1], ["@212", 2]]
+  -
+    id: "@217"
+    edge: [["@216", 1], ["@202", 0]]
+  -
+    id: "@218"
+    edge: [["@216", 2], ["@209", 1]]
+  -
+    id: "@222"
+    edge: [["@220", 0], ["@221", 0]]
+  -
+    id: "@224"
+    edge: [["@221", 1], ["@231", 0]]
+  -
+    id: "@225"
+    edge: [["@223", 1], ["@98", 1]]
+  -
+    id: "@228"
+    edge: [["@227", 2], ["@237", 0]]
+  -
+    id: "@229"
+    edge: [["@227", 1], ["@220", 1]]
+  -
+    id: "@23"
+    edge: [["@22", 1], ["@419", 0]]
+  -
+    id: "@232"
+    edge: [["@231", 1], ["@223", 0]]
+  -
+    id: "@235"
+    edge: [["@234", 1], ["@227", 0]]
+  -
+    id: "@238"
+    edge: [["@237", 1], ["@351", 0]]
+  -
+    id: "@241"
+    edge: [["@240", 1], ["@361", 0]]
+  -
+    id: "@245"
+    edge: [["@243", 0], ["@254", 0]]
+  -
+    id: "@247"
+    edge: [["@246", 0], ["@240", 0]]
+  -
+    id: "@248"
+    edge: [["@244", 1], ["@246", 2]]
+  -
+    id: "@251"
+    edge: [["@250", 1], ["@257", 0]]
+  -
+    id: "@252"
+    edge: [["@250", 2], ["@243", 1]]
+  -
+    id: "@255"
+    edge: [["@254", 1], ["@244", 0]]
+  -
+    id: "@258"
+    edge: [["@257", 1], ["@365", 0]]
+  -
+    id: "@261"
+    edge: [["@260", 1], ["@246", 1]]
+  -
+    id: "@265"
+    edge: [["@263", 0], ["@285", 0]]
+  -
+    id: "@267"
+    edge: [["@266", 0], ["@165", 0]]
+  -
+    id: "@268"
+    edge: [["@264", 1], ["@266", 1]]
+  -
+    id: "@271"
+    edge: [["@270", 2], ["@96", 1]]
+  -
+    id: "@272"
+    edge: [["@270", 1], ["@263", 1]]
+  -
+    id: "@275"
+    edge: [["@274", 1], ["@270", 0]]
+  -
+    id: "@286"
+    edge: [["@285", 1], ["@264", 0]]
+  -
+    id: "@291"
+    edge: [["@289", 0], ["@300", 0]]
+  -
+    id: "@293"
+    edge: [["@292", 0], ["@171", 0]]
+  -
+    id: "@294"
+    edge: [["@290", 1], ["@292", 1]]
+  -
+    id: "@297"
+    edge: [["@296", 2], ["@168", 0]]
+  -
+    id: "@298"
+    edge: [["@296", 1], ["@289", 1]]
+  -
+    id: "@301"
+    edge: [["@300", 1], ["@290", 0]]
+  -
+    id: "@304"
+    edge: [["@303", 1], ["@7", 0]]
+  -
+    id: "@307"
+    edge: [["@306", 1], ["@153", 0]]
+  -
+    id: "@315"
+    edge: [["@312", 1], ["@317", 0]]
+  -
+    id: "@318"
+    edge: [["@317", 1], ["@402", 0]]
+  -
+    id: "@33"
+    edge: [["@32", 0], ["@156", 0]]
+  -
+    id: "@333"
+    edge: [["@332", 1], ["@147", 0]]
+  -
+    id: "@34"
+    edge: [["@30", 0], ["@32", 2]]
+  -
+    id: "@346"
+    edge: [["@345", 1], ["@234", 0]]
+  -
+    id: "@352"
+    edge: [["@351", 1], ["@216", 0]]
+  -
+    id: "@353"
+    edge: [["@350", 1], ["@162", 0]]
+  -
+    id: "@356"
+    edge: [["@355", 1], ["@260", 0]]
+  -
+    id: "@362"
+    edge: [["@361", 1], ["@373", 0]]
+  -
+    id: "@364"
+    edge: [["@363", 1], ["@118", 0]]
+  -
+    id: "@367"
+    edge: [["@366", 1], ["@138", 0]]
+  -
+    id: "@368"
+    edge: [["@365", 1], ["@376", 0]]
+  -
+    id: "@370"
+    edge: [["@369", 1], ["@141", 0]]
+  -
+    id: "@372"
+    edge: [["@371", 1], ["@150", 0]]
+  -
+    id: "@374"
+    edge: [["@373", 1], ["@345", 0]]
+  -
+    id: "@377"
+    edge: [["@376", 1], ["@371", 0]]
+  -
+    id: "@393"
+    edge: [["@392", 1], ["@48", 0]]
+  -
+    id: "@395"
+    edge: [["@390", 1], ["@186", 0]]
+  -
+    id: "@397"
+    edge: [["@396", 1], ["@86", 0]]
+  -
+    id: "@399"
+    edge: [["@398", 1], ["@89", 0]]
+  -
+    id: "@40"
+    edge: [["@60", 0], ["@73", 2]]
+  -
+    id: "@403"
+    edge: [["@402", 1], ["@314", 0]]
+  -
+    id: "@414"
+    edge: [["@413", 1], ["@18", 0]]
+  -
+    id: "@42"
+    edge: [["@41", 1], ["@39", 0]]
+  -
+    id: "@420"
+    edge: [["@419", 1], ["@426", 0]]
+  -
+    id: "@423"
+    edge: [["@422", 0], ["@429", 0]]
+  -
+    id: "@425"
+    edge: [["@18", 1], ["@422", 1]]
+  -
+    id: "@427"
+    edge: [["@426", 1], ["@449", 0]]
+  -
+    id: "@43"
+    edge: [["@41", 2], ["@36", 0]]
+  -
+    id: "@430"
+    edge: [["@429", 1], ["@435", 0]]
+  -
+    id: "@433"
+    edge: [["@432", 1], ["@447", 0]]
+  -
+    id: "@436"
+    edge: [["@435", 1], ["@451", 0]]
+  -
+    id: "@439"
+    edge: [["@438", 1], ["@417", 0]]
+  -
+    id: "@442"
+    edge: [["@441", 1], ["@415", 0]]
+  -
+    id: "@448"
+    edge: [["@447", 1], ["@438", 0]]
+  -
+    id: "@450"
+    edge: [["@449", 1], ["@432", 0]]
+  -
+    id: "@452"
+    edge: [["@451", 1], ["@441", 0]]
+  -
+    id: "@455"
+    edge: [["@454", 0], ["@465", 0]]
+  -
+    id: "@460"
+    edge: [["@459", 1], ["@456", 0]]
+  -
+    id: "@463"
+    edge: [["@462", 1], ["@459", 0]]
+  -
+    id: "@466"
+    edge: [["@465", 1], ["@462", 0]]
+  -
+    id: "@468"
+    edge: [["@467", 0], ["@479", 0]]
+  -
+    id: "@470"
+    edge: [["@469", 1], ["@472", 0]]
+  -
+    id: "@473"
+    edge: [["@472", 1], ["@91", 1]]
+  -
+    id: "@477"
+    edge: [["@476", 1], ["@482", 0]]
+  -
+    id: "@480"
+    edge: [["@479", 1], ["@476", 0]]
+  -
+    id: "@483"
+    edge: [["@482", 1], ["@469", 0]]
+  -
+    id: "@49"
+    edge: [["@48", 1], ["@41", 0]]
+  -
+    id: "@494"
+    edge: [["@493", 1], ["@174", 0]]
+  -
+    id: "@503"
+    edge: [["@502", 1], ["@116", 0]]
+  -
+    id: "@506"
+    edge: [["@505", 1], ["@64", 0]]
+  -
+    id: "@508"
+    edge: [["@504", 0], ["@517", 0]]
+  -
+    id: "@510"
+    edge: [["@509", 1], ["@126", 0]]
+  -
+    id: "@512"
+    edge: [["@507", 1], ["@511", 0]]
+  -
+    id: "@514"
+    edge: [["@511", 1], ["@521", 0]]
+  -
+    id: "@516"
+    edge: [["@515", 1], ["@513", 0]]
+  -
+    id: "@518"
+    edge: [["@517", 1], ["@507", 0]]
+  -
+    id: "@520"
+    edge: [["@519", 0], ["@504", 1]]
+  -
+    id: "@522"
+    edge: [["@521", 1], ["@515", 0]]
+  -
+    id: "@53"
+    edge: [["@51", 0], ["@54", 0]]
+  -
+    id: "@55"
+    edge: [["@54", 1], ["@52", 0]]
+  -
+    id: "@58"
+    edge: [["@36", 1], ["@51", 1]]
+  -
+    id: "@59"
+    edge: [["@52", 1], ["@30", 1]]
+  -
+    id: "@65"
+    edge: [["@64", 2], ["@198", 0]]
+  -
+    id: "@67"
+    edge: [["@64", 1], ["@66", 0]]
+  -
+    id: "@70"
+    edge: [["@66", 1], ["@69", 0]]
+  -
+    id: "@72"
+    edge: [["@69", 1], ["@71", 0]]
+  -
+    id: "@74"
+    edge: [["@73", 0], ["@84", 0]]
+  -
+    id: "@75"
+    edge: [["@71", 1], ["@73", 1]]
+  -
+    id: "@76"
+    edge: [["@68", 1], ["@79", 0]]
+  -
+    id: "@78"
+    edge: [["@77", 0], ["@60", 1]]
+  -
+    id: "@8"
+    edge: [["@7", 1], ["@493", 0]]
+  -
+    id: "@80"
+    edge: [["@79", 1], ["@392", 0]]
+  -
+    id: "@82"
+    edge: [["@81", 1], ["@350", 0]]
+  -
+    id: "@85"
+    edge: [["@84", 1], ["@396", 0]]
+  -
+    id: "@87"
+    edge: [["@86", 1], ["@68", 0]]
+  -
+    id: "@88"
+    edge: [["@83", 1], ["@81", 0]]
+  -
+    id: "@90"
+    edge: [["@89", 1], ["@83", 0]]
+  -
+    id: "@97"
+    edge: [["@96", 0], ["@100", 0]]
+  -
+    id: "@99"
+    edge: [["@98", 0], ["@274", 0]]
+objects:
+  -
+    id: "101"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@332"
+  - {id: "12", user-type: "g_sig_gr", attrs: {DirectionLeg: "0"}, node: "@515"}
+  -
+    id: "121"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@363"
+  -
+    id: "123"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@355"
+  -
+    id: "124"
+    user-type: "g_sig_shunt_2"
+    attrs: {DirectionLeg: "0"}
+    node: "@366"
+  -
+    id: "126"
+    user-type: "g_sig_shunt_2"
+    attrs: {DirectionLeg: "0"}
+    node: "@369"
+  -
+    id: "131"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@306"
+  -
+    id: "133"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@371"
+  -
+    id: "135"
+    user-type: "g_sig_shunt_2"
+    attrs: {DirectionLeg: "1"}
+    node: "@392"
+  -
+    id: "136"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "0"}
+    node: "@351"
+  -
+    id: "137"
+    user-type: "g_sig_shunt_2"
+    attrs: {DirectionLeg: "1"}
+    node: "@350"
+  -
+    id: "138"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "0"}
+    node: "@317"
+  -
+    id: "139"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "1"}
+    node: "@345"
+  -
+    id: "140"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "0"}
+    node: "@303"
+  -
+    id: "142"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "0"}
+    node: "@361"
+  -
+    id: "144"
+    user-type: "g_sig_shunt_3"
+    attrs: {DirectionLeg: "0"}
+    node: "@365"
+  -
+    id: "15"
+    user-type: "g_sig_yr_medium"
+    attrs: {DirectionLeg: "1"}
+    node: "@392"
+  -
+    id: "17"
+    user-type: "g_sig_ygyr_medium"
+    attrs: {DirectionLeg: "1", is_semi_automatic: "True"}
+    node: "@350"
+  -
+    id: "19"
+    user-type: "g_sig_ygyr"
+    attrs: {DirectionLeg: "1", is_semi_automatic: "True"}
+    node: "@493"
+  - {id: "202a", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@110"}
+  - {id: "202b", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@113"}
+  - {id: "203a", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@73"}
+  - {id: "203b", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@64"}
+  - {id: "294a", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@227"}
+  - {id: "294b", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@98"}
+  - {id: "295a", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@250"}
+  - {id: "295b", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@246"}
+  - {id: "296", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@100"}
+  - {id: "297a", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@41"}
+  - {id: "297b", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@32"}
+  - {id: "298a", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@270"}
+  - {id: "298b", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@266"}
+  - {id: "299a", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@296"}
+  - {id: "299b", user-type: "g_point", attrs: {BentLeg: "1"}, node: "@292"}
+  - {id: "5", user-type: "g_sig_gr", attrs: {DirectionLeg: "1"}, node: "@517"}
+  -
+    id: "A502"
+    user-type: "g_sig_ygyr_medium"
+    attrs:
+      DirectionLeg: "0"
+      default_aspect: "Y"
+      is_automatic: "True"
+      is_semi_automatic: "True"
+    node: "@451"
+  -
+    id: "A502:L"
+    user-type: "g_sig_ygyr_medium"
+    attrs: {DirectionLeg: "0", default_aspect: "Y", is_automatic: "True"}
+    node: "@482"
+  -
+    id: "A515"
+    user-type: "g_sig_ygyr_medium"
+    attrs: {DirectionLeg: "1", default_aspect: "YY", is_automatic: "True"}
+    node: "@449"
+  -
+    id: "A521"
+    user-type: "g_sig_ygyr_medium"
+    attrs: {DirectionLeg: "1", default_aspect: "Y", is_automatic: "True"}
+    node: "@462"
+  - {id: "B", user-type: "g_route_button", attrs: {}, node: "@135"}
+  - {id: "C", user-type: "g_route_button", attrs: {}, node: "@132"}
+  -
+    id: "C-3"
+    user-type: "g_sig_calling_on"
+    attrs: {DirectionLeg: "1"}
+    node: "@390"
+  -
+    id: "C18"
+    user-type: "g_sig_calling_on"
+    attrs: {DirectionLeg: "0"}
+    node: "@413"
+  -
+    id: "Chakeri"
+    user-type: "g_obj_location"
+    attrs: {tag_id_range: "1-150", tin_id_range: "131-180"}
+    node: "@135"
+  - {id: "D", user-type: "g_route_button", attrs: {}, node: "@89"}
+  - {id: "E", user-type: "g_route_button", attrs: {}, node: "@86"}
+  - {id: "G", user-type: "g_route_button", attrs: {}, node: "@7"}
+  - {id: "H", user-type: "g_route_button", attrs: {}, node: "@22"}
+  - {id: "J", user-type: "g_route_button", attrs: {}, node: "@126"}
+  - {id: "K", user-type: "g_route_button", attrs: {}, node: "@129"}
+  - {id: "L1", user-type: "g_line_number", attrs: {}, node: "@135"}
+  - {id: "L2", user-type: "g_line_number", attrs: {}, node: "@132"}
+  - {id: "L3", user-type: "g_line_number", attrs: {}, node: "@89"}
+  - {id: "L4", user-type: "g_line_number", attrs: {}, node: "@86"}
+  - {id: "L5", user-type: "g_line_number", attrs: {}, node: "@521"}
+  - {id: "LC NO.75-1", user-type: "g_level_crossing_track", attrs: {}, node: "@502"}
+  - {id: "LC NO.75-2", user-type: "g_level_crossing_track", attrs: {}, node: "@505"}
+  -
+    id: "S18"
+    user-type: "g_sig_ygyr_long"
+    attrs:
+      DirectionLeg: "0"
+      "Has route intiactor 1": "True"
+      has_route_indicator_1: "True"
+      is_semi_automatic: "True"
+    node: "@413"
+  -
+    id: "S2"
+    user-type: "g_sig_ygyr"
+    attrs: {DirectionLeg: "0", is_semi_automatic: "True"}
+    node: "@509"
+  -
+    id: "S3"
+    user-type: "g_sig_ygyr_long"
+    attrs:
+      DirectionLeg: "1"
+      has_route_indicator_1: "True"
+      is_semi_automatic: "True"
+    node: "@390"
+  -
+    id: "S4"
+    user-type: "g_sig_ygyr_medium"
+    attrs:
+      DirectionLeg: "0"
+      "Has route intiactor 1": "True"
+      is_semi_automatic: "True"
+    node: "@366"
+  - {id: "S6", user-type: "g_sig_yr", attrs: {DirectionLeg: "0"}, node: "@369"}
+  - {id: "SA", user-type: "g_shunt_route_button", attrs: {}, node: "@317"}
+  - {id: "SB", user-type: "g_shunt_route_button", attrs: {}, node: "@373"}
+  - {id: "SC", user-type: "g_shunt_route_button", attrs: {}, node: "@351"}
+  - {id: "SD", user-type: "g_shunt_route_button", attrs: {}, node: "@376"}
+  - {id: "SM'S PANEL", user-type: "g_vdu_panel", attrs: {}, node: null}
+  - {id: "ST", user-type: "g_shunt_route_button", attrs: {}, node: "@355"}
+  - {id: "T1", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@216"}
+  - {id: "T2", user-type: "g_point", attrs: {BentLeg: "2"}, node: "@212"}
+  -
+    id: "down"
+    user-type: "g_direction"
+    attrs: {Positive: "False"}
+    node: null
+  - {id: "g_axle_counter-46", user-type: "g_axle_counter", attrs: {}, node: "@517"}
+  - {id: "g_axle_counter-47", user-type: "g_axle_counter", attrs: {}, node: "@515"}
+  - {id: "g_bslb-1", user-type: "g_bslb", attrs: {DirectionLeg: "1"}, node: "@168"}
+  - {id: "g_dead_end-1", user-type: "g_dead_end", attrs: {}, node: "@314"}
+  - {id: "g_dead_end-2", user-type: "g_dead_end", attrs: {}, node: "@202"}
+  - {id: "g_dead_end-3", user-type: "g_dead_end", attrs: {}, node: "@204"}
+  - {id: "g_dead_end-4", user-type: "g_dead_end", attrs: {}, node: "@201"}
+  - {id: "g_dead_end-5", user-type: "g_dead_end", attrs: {}, node: "@207"}
+  -
+    id: "g_delim_track_circuit-1"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@68"
+  -
+    id: "g_delim_track_circuit-10"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@54"
+  -
+    id: "g_delim_track_circuit-11"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@116"
+  -
+    id: "g_delim_track_circuit-12"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@118"
+  -
+    id: "g_delim_track_circuit-13"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@84"
+  -
+    id: "g_delim_track_circuit-14"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@120"
+  -
+    id: "g_delim_track_circuit-15"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@122"
+  -
+    id: "g_delim_track_circuit-16"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@124"
+  -
+    id: "g_delim_track_circuit-17"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@432"
+  -
+    id: "g_delim_track_circuit-18"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@435"
+  -
+    id: "g_delim_track_circuit-19"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@438"
+  -
+    id: "g_delim_track_circuit-2"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@79"
+  -
+    id: "g_delim_track_circuit-20"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@441"
+  -
+    id: "g_delim_track_circuit-21"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@138"
+  -
+    id: "g_delim_track_circuit-22"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@141"
+  -
+    id: "g_delim_track_circuit-23"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@144"
+  -
+    id: "g_delim_track_circuit-24"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@147"
+  -
+    id: "g_delim_track_circuit-25"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@150"
+  -
+    id: "g_delim_track_circuit-26"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@153"
+  -
+    id: "g_delim_track_circuit-27"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@156"
+  -
+    id: "g_delim_track_circuit-28"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@159"
+  -
+    id: "g_delim_track_circuit-29"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@162"
+  -
+    id: "g_delim_track_circuit-3"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@81"
+  -
+    id: "g_delim_track_circuit-30"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@165"
+  -
+    id: "g_delim_track_circuit-31"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@168"
+  -
+    id: "g_delim_track_circuit-32"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@171"
+  -
+    id: "g_delim_track_circuit-33"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@174"
+  -
+    id: "g_delim_track_circuit-34"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@177"
+  -
+    id: "g_delim_track_circuit-35"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@456"
+  -
+    id: "g_delim_track_circuit-36"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@183"
+  -
+    id: "g_delim_track_circuit-37"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@186"
+  -
+    id: "g_delim_track_circuit-38"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@189"
+  -
+    id: "g_delim_track_circuit-39"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@192"
+  -
+    id: "g_delim_track_circuit-4"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@83"
+  -
+    id: "g_delim_track_circuit-40"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@195"
+  -
+    id: "g_delim_track_circuit-41"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@198"
+  -
+    id: "g_delim_track_circuit-42"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@459"
+  -
+    id: "g_delim_track_circuit-44"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@469"
+  -
+    id: "g_delim_track_circuit-45"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@472"
+  -
+    id: "g_delim_track_circuit-46"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@231"
+  -
+    id: "g_delim_track_circuit-47"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@234"
+  -
+    id: "g_delim_track_circuit-48"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@237"
+  -
+    id: "g_delim_track_circuit-49"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@240"
+  -
+    id: "g_delim_track_circuit-5"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@419"
+  -
+    id: "g_delim_track_circuit-50"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@91"
+  -
+    id: "g_delim_track_circuit-51"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@476"
+  -
+    id: "g_delim_track_circuit-52"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@254"
+  -
+    id: "g_delim_track_circuit-53"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@257"
+  -
+    id: "g_delim_track_circuit-54"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@260"
+  -
+    id: "g_delim_track_circuit-55"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@479"
+  -
+    id: "g_delim_track_circuit-58"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@274"
+  -
+    id: "g_delim_track_circuit-6"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@18"
+  -
+    id: "g_delim_track_circuit-63"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@285"
+  -
+    id: "g_delim_track_circuit-67"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@300"
+  -
+    id: "g_delim_track_circuit-7"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@426"
+  -
+    id: "g_delim_track_circuit-71"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@312"
+  -
+    id: "g_delim_track_circuit-8"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@48"
+  -
+    id: "g_delim_track_circuit-9"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@429"
+  -
+    id: "g_delim_track_circuit-98"
+    user-type: "g_delim_track_circuit"
+    attrs: {}
+    node: "@205"
+  -
+    id: "g_stop_board-1"
+    user-type: "g_stop_board"
+    attrs: {DirectionLeg: "0"}
+    node: "@396"
+  -
+    id: "g_stop_board-2"
+    user-type: "g_stop_board"
+    attrs: {DirectionLeg: "0"}
+    node: "@398"
+  -
+    id: "g_stop_board-3"
+    user-type: "g_stop_board"
+    attrs: {DirectionLeg: "1"}
+    node: "@351"
+  -
+    id: "g_stop_board-4"
+    user-type: "g_stop_board"
+    attrs: {DirectionLeg: "1"}
+    node: "@402"
+  - {id: "up", user-type: "g_direction", attrs: {Positive: "True"}, node: null}
+paths:
+  - {id: "DOWN LOOP", user-type: "g_line", attrs: {}, start: "@105", edges: ["@106", "@104", "@111", "@123", "@370", "@142", "@136", "@333", "@148", "@251", "@258", "@368", "@377", "@372", "@151", "@99", "@275", "@271", "@97", "@102", "@315", "@318", "@403"]}
+  - {id: "DOWN MAIN", user-type: "g_line", attrs: {}, start: "@467", edges: ["@468", "@480", "@477", "@483", "@470", "@473", "@19", "@130", "@193", "@510", "@127", "@364", "@119", "@503", "@117", "@114", "@121", "@367", "@139", "@133", "@145", "@307", "@154", "@267", "@166", "@297", "@169", "@178", "@414", "@425", "@423", "@430", "@436", "@452", "@442"]}
+  - {id: "PQRS SIDING", user-type: "g_line", attrs: {}, start: "@207", edges: ["@208", "@213", "@206"]}
+  - {id: "THIRD LINE", user-type: "g_line", attrs: {}, start: "@519", edges: ["@520", "@508", "@518", "@512", "@514", "@522", "@516"]}
+  - {id: "TTM SIDING", user-type: "g_line", attrs: {}, start: "@201", edges: ["@203", "@356", "@261", "@247", "@241", "@362", "@374", "@346", "@235", "@228", "@238", "@352", "@217"]}
+  - {id: "UP LOOP", user-type: "g_line", attrs: {}, start: "@77", edges: ["@78", "@40", "@74", "@85", "@397", "@87", "@76", "@80", "@393", "@49", "@42"]}
+  - {id: "UP MAIN", user-type: "g_line", attrs: {}, start: "@454", edges: ["@455", "@466", "@463", "@460", "@2", "@184", "@190", "@395", "@187", "@196", "@506", "@65", "@199", "@399", "@90", "@88", "@82", "@353", "@163", "@33", "@157", "@160", "@293", "@172", "@304", "@8", "@494", "@175", "@23", "@420", "@427", "@450", "@433", "@448", "@439"]}
+areas:
+  - {id: "17AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@171", "@174", "@303", "@493", "@7"], edges: ["@172", "@304", "@494", "@8"]}
+  - {id: "17T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@156", "@159"], edges: ["@157"]}
+  - {id: "18T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@168", "@177"], edges: ["@169"]}
+  - {id: "19AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@419", "@426"], edges: ["@420"]}
+  - {id: "19BT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@426", "@432", "@449"], edges: ["@427", "@450"]}
+  - {id: "19T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@174", "@22", "@419"], edges: ["@175", "@23"]}
+  - {id: "202bT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@107", "@113", "@116", "@120", "@124"], edges: ["@109", "@114", "@115", "@117"]}
+  - {id: "203T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@195", "@198", "@505", "@60", "@64", "@66", "@69", "@71", "@73", "@77", "@84"], edges: ["@196", "@40", "@506", "@65", "@67", "@70", "@72", "@74", "@75", "@78"]}
+  - {id: "294aXT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@220", "@221", "@227", "@231", "@234", "@237"], edges: ["@222", "@224", "@228", "@229", "@235"]}
+  - {id: "294bXT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@150", "@223", "@231", "@274", "@98"], edges: ["@151", "@225", "@232", "@99"]}
+  - {id: "295aXT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@147", "@243", "@250", "@254", "@257"], edges: ["@148", "@245", "@251", "@252"]}
+  - {id: "295bXT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@240", "@244", "@246", "@254", "@260"], edges: ["@247", "@248", "@255", "@261"]}
+  - {id: "297aT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@36", "@39", "@41", "@48", "@51", "@54"], edges: ["@42", "@43", "@49", "@53", "@58"]}
+  - {id: "297bT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@156", "@162", "@30", "@32", "@52", "@54"], edges: ["@163", "@33", "@34", "@55", "@59"]}
+  - {id: "298aXT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@100", "@263", "@270", "@274", "@285", "@312", "@95", "@96"], edges: ["@101", "@102", "@265", "@271", "@272", "@275", "@97"]}
+  - {id: "298bT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@153", "@165", "@264", "@266", "@285"], edges: ["@154", "@267", "@268", "@286"]}
+  - {id: "299aT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@165", "@168", "@289", "@296", "@300"], edges: ["@166", "@291", "@297", "@298"]}
+  - {id: "299bT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@159", "@171", "@290", "@292", "@300"], edges: ["@160", "@293", "@294", "@301"]}
+  - {id: "2AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@472", "@91"], edges: ["@473"]}
+  - {id: "2BT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@469", "@472"], edges: ["@470"]}
+  - {id: "2CT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@469", "@476", "@482"], edges: ["@477", "@483"]}
+  - {id: "2T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@129", "@192", "@91"], edges: ["@130", "@19"]}
+  - {id: "3T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@186", "@195"], edges: ["@187"]}
+  - {id: "4AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@116", "@118", "@502"], edges: ["@119", "@503"]}
+  - {id: "4T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@118", "@126", "@192", "@363", "@509"], edges: ["@127", "@193", "@364", "@510"]}
+  - {id: "A142XT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@234", "@240", "@345", "@361", "@373"], edges: ["@241", "@346", "@362", "@374"]}
+  - {id: "A502AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@18", "@422", "@429"], edges: ["@423", "@425"]}
+  - {id: "A502T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@476", "@479"], edges: ["@480"]}
+  - {id: "A502T:R", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@429", "@435"], edges: ["@430"]}
+  - {id: "A504AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@435", "@441", "@451"], edges: ["@436", "@452"]}
+  - {id: "A515AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@417", "@438"], edges: ["@439"]}
+  - {id: "A515T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@432", "@438", "@447"], edges: ["@433", "@448"]}
+  - {id: "A521AT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@183", "@456"], edges: ["@2"]}
+  - {id: "A521BT", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@183", "@189"], edges: ["@184"]}
+  - {id: "A521T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@456", "@459"], edges: ["@460"]}
+  - {id: "C18T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@177", "@18", "@413"], edges: ["@178", "@414"]}
+  - {id: "C3T", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@186", "@189", "@390"], edges: ["@190", "@395"]}
+  - {id: "DLT1", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@150", "@257", "@365", "@371", "@376"], edges: ["@258", "@368", "@372", "@377"]}
+  - {id: "DLT2", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@135", "@141", "@147", "@332"], edges: ["@136", "@142", "@333"]}
+  - {id: "DLT3", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@122", "@141", "@369"], edges: ["@123", "@370"]}
+  - {id: "DMT1", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@144", "@153", "@306"], edges: ["@145", "@307"]}
+  - {id: "DMT2", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@132", "@138", "@144"], edges: ["@133", "@139"]}
+  - {id: "DMT3", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@120", "@138", "@366"], edges: ["@121", "@367"]}
+  - {id: "LC NO.75", user-type: "g_level_crossing", attrs: {}, nodes: ["@502", "@505"], edges: []}
+  - {id: "ULT1", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@396", "@68", "@84", "@86"], edges: ["@397", "@85", "@87"]}
+  - {id: "ULT2", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@68", "@79"], edges: ["@76"]}
+  - {id: "ULT3", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@392", "@48", "@79"], edges: ["@393", "@80"]}
+  - {id: "UMT1", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@198", "@398", "@83", "@89"], edges: ["@199", "@399", "@90"]}
+  - {id: "UMT2", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@81", "@83"], edges: ["@88"]}
+  - {id: "UMT3", user-type: "g_area_track_circuit", attrs: {}, nodes: ["@162", "@350", "@81"], edges: ["@353", "@82"]}

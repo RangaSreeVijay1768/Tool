@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<script_configurations>
+
+  <!-- DOCUMENTER MODULE -->
+  <state value="layout">
+    <role value="exporter">
+
+      <script name="Generate simple schematic (bmp)"
+                file="documenter_module/generate_schematic_track_plan.py">
+          <info>Generate schematic track plan.</info>
+        </script>
+
+    </role>
+  </state>
+
+  <state value="tools">
+    <role value="exporter">
+
+      <script name="Generate RFID tag-TIN layout (bmp)"
+              file="documenter_module/generate_schematic_track_plan.py">
+        <info>Generate schematic track plan</info>
+      </script>
+
+      <script name="Generate RCT (xlsx)"
+              file="documenter_module/gen_control_table.py">
+        <info>Generate interlocking control table
+        </info>
+      </script>
+
+      <script name="Generate TOC (xlsx)"
+              file="documenter_module/gen_TOC.py">
+        <info>Generate Kavach control table
+        </info>
+      </script>
+
+      <script name="Generate TD (xlsx)"
+              file="documenter_module/gen_TD.py">
+        <info>Generate Tag Data table
+        </info>
+      </script>
+
+      <script name="Export LCF railyard (rjson)"
+              file="documenter_module/export_lcf_railyard.py">
+        <info>Export LCF railyard
+        </info>
+      </script>
+
+    </role>
+  </state>
+
+  <!-- VERIFIER MODULE -->
+  <state value="verifier">
+    <role value="exporter">
+      <script name="Verification report (Asciidoc)"
+              file="verifier_module/verification_report.py">
+        <info>Generate verification report in asciidoc format.</info>
+      </script>
+
+      <script name="Deviations draft (dv)"
+              file="verifier_module/deviations_draft.py">
+        <info>Generate a draft deviations file.</info>
+      </script>
+    </role>
+  </state>
+
+  <!-- CODER MODULE -->
+  <!--
+  <state value="tools">
+    <role value="exporter">
+      <script name="Generate Code"
+              file="coder_module/code_export.py"
+              setup="coder_module/code_export_setup.py">
+        <info> Generate code </info>
+        <capability value="CoderModule"/>
+      </script>
+    </role>
+  </state>
+  -->
+
+</script_configurations>
+

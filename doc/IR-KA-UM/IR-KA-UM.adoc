@@ -1,0 +1,151 @@
+:doc_date: 2025-09-05
+:doc_id: IR-KA-UM
+:doc_ver: 0.3.dev
+
+= Prover iLock package IR-Kavach: User manual
+noauthor
+{doc_ver}, {doc_date}
+:stem: asciimath
+:toc:
+:toclevels: 5
+:lang: en
+:bibtex-order: appearance
+:sectnums:
+:imagesdir: ./images/
+:orgname: Prover Technology
+:bibloid: {doc_id}
+:edition: {revnumber}
+:revision-1: 0.1 | 2025-07-09 | HF | First version
+:revision-1: 0.2 | 2025-09-05 | HF | Description of outputs
+:revision-1: 0.3 | 2025-xx-yy |  | 
+
+// Useful characters: –(em–dash),­(soft­hypen), (n b space)
+// ---------------------------------------------------------------------
+
+== Introduction
+
+This is the user manual for the Indian Railways (IR) package
+supporting Kavach (Indian ERTMS like system) configuration data
+generation.
+
+This document is not a user manual for the tool Prover iLock itself.
+Only for the specifics related to this particular Prover iLock
+package. For a more general user manual for Prover iLock, see
+cite:[PiL:SUG].
+
+== Configuration
+
+This section describes how to configure a particular station using the
+IR Kavach GA.
+
+=== Inputs
+
+The configuration is based on the following input documemts:
+
+**Signal Interlocking Plan (SIP)**:: schematic plan showing the layout
+  of the station area.
+
+**TAG & TIN ranges**:: Excel table with ranges for RFID tag and TIN area IDs.
+
+**Survey data**:: Excel table with drone survey position and distance
+  measurements for object locations.
+
+The survey data Excel sheet must be placed in the folder `config` in
+the project folder.
+
+=== Layout drawing
+
+The first step of drawing the layout is to set up the the SIP as a
+background image. The background image needs to be scaled to match the
+scale of the symbols in the tool. First draw a short piece of track
+with a single signal. Then add the SIP background image, adjust the
+scale, and move it around to align with the drawn signal. Now continue
+drawing the full layout.
+
+Typically the symbols drawn map 1:1 in Prover iLock and the SIP. Some
+objects deserve special mentioning:
+
+**Main signals** Main signals are often co-located with shunt signals
+  and/or calling on signals. These are drawn as separate objects but
+  need to be placed in the same node. The main signal symbols exist in
+  three variants, with different length of the pole to accomodate the
+  symbol of any co-located signals.
+  +
+  When drawing you can right-click an already placed symbol and choose
+  to replace it with one of the variations. The default is the
+  "`short`" symbol. Main signals with an associated shunt signal
+  should be using the "`medium`" symbol (and a co-placed dependent
+  shunt signal), and signals with an associated calling on signal
+  should be using the "`long`" symbol (and a co-placed calling on
+  signal).
+  +
+  _Route indicators_, _automatic/semi automatic_ signals, and _default
+  aspects_ are configured using attributes on the signal. Double click
+  the signal to bring up the configuration options.
+
+**Location object**: Add a `g_obj_location` object for the station
+  itself, named after the station. Double clicking this object brings
+  up a panel with additional configuration parameters for the station.
+  The RFID tag and TIN area ranges are taken from the "`TAG &
+  TIN*.xlsx`" document.
+
+**Direction arrows**: Add `g_direction` arrows pointing to the left
+  (typically named "`down`") and to the right (typically named "`up`").
+
+**Line paths**: Add `g_line` paths corresponding to the line arrows
+  given in the SIP. On the SIP these are typically drawn as arrows
+  near the station building center line, for example labeled "`UP
+  MAIN`", "`DN LOOP`" etc.. The line paths should be the full extent
+  of the line and should be named *as they are named in the "`Survey
+  data`" Excel sheet*, column B. Note that this name may differ from
+  the name used in the SIP. Each line path should be associated with a
+  line number object of type `g_line_number`, whose name represents the 
+  line’s number (e.g., L1).
+
+== Features
+
+The `ir_kavach` package will take the configuration and automatically
+calculate possible routes and populate a rich object model with
+parameters based on the geographical relations and the imported drone
+survey data.
+
+* Partition the railyard into "`block section`"s and a "`station
+  section`" area
+* Calculate which signals are the "`advanced starter signals`"
+
+Specifically relevant to the Kavach system are the following features.
+
+* Partition the railyard into TINs and non-Kavach areas
+* Add RFID tags in various locations
+** Signal foot tags
+** TIN discrimination tags
+** Normal tags 200m in approach of signal
+** Exit tags when leaving the Kavach area
+** Adjustment tags
+
+=== Outputs
+
+The main features are accessible from the "`Documenter module`" in
+Prover iLock.
+
+**RFID tag and TIN area track plan**:: A bitmap image of the schematic
+  track plan, including the automatically generated RFID tag
+  placements, and TIN areas. Also includes survey data position
+  information for all objects.
+
+**TOC tables** The Kavach table of control in Excel format. A table
+  listing the main routes in the station along with information about
+  RFID tags and TIN areas.
+
+**RCT tables**:: A draft version of the RCT tables in Excel format can
+  be generated from the configuration. This feature is a prototype
+  from an earlier project.
+
+**TD tables**:: Tag Data table, listing information about the RFID tags.
+
+**LCF railyard**:: Export the railyard in LCF format, for consumption
+  by external tools.
+
+[role="references"]
+== References
+bibliography::IR-KA-UM.bib[ieee]

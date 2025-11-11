@@ -1,0 +1,711 @@
+{
+  "default-switch-type": "g_point",
+  "background-color": "#ffffff",
+  "track-color": "#000000",
+  "track-width": 1,
+  "path-width": 3,
+  "area-width": 10,
+  "switch-edge-distance": 6,
+  "initial-layers": [
+    { name: "top" },
+    { name: "button", show-labels: false, show-entities: false },
+    { name: "paths", show-labels: true, show-entities: false },
+    { name: "areas", show-labels: true, show-entities: false },
+    { name: "tin" },
+    { name: "default" },
+    { name: "bottom" }
+  ],
+
+  "user-types": [
+    {
+      "user-type": "g_area_track_circuit",
+      "folder": "Areas",
+      "icon": "../icons/g_area_track_circuit.png",
+      "delimiter-type": "RY_DELIMITER",
+      "colors": {
+        "Occupied": "#ff0000"
+      },
+      "label-font": { "size": 11 },
+      "default-layer": "areas"
+    },
+    {
+      "user-type": "g_delim_track_circuit",
+      "folder": "Delimiters",
+      "hide-labels": true,
+      "icon": "../icons/g_delim_track_circuit.png",
+      "graphics": "../graphics/g_delim_track_circuit.svg",
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_axle_counter",
+      "folder": "Delimiters",
+      "hide-labels": true,
+      "icon": "../icons/g_axle_counter.png",
+      "graphics": "../graphics/g_axle_counter.svg",
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_direction",
+      "folder": "Directions",
+      "icon": "../icons/g_direction.png",
+      "graphics": "../graphics/g_direction.svg"
+    },
+    {
+      "user-type": "g_obj_location",
+      "folder": "Locations",
+      "icon": "../icons/g_obj_location.png",
+      "graphics": "../graphics/g_obj_location.svg"
+    },
+    {
+      "user-type": "g_fouling_mark",
+      "folder": "Locations",
+      "icon": "../icons/g_fouling_mark.png",
+      "graphics": "../graphics/g_fouling_mark.svg"
+    },
+    {
+      "user-type": "g_location",
+      "folder": "Locations",
+      "icon": "../icons/g_obj_location.png",
+      "hide": true,
+      "default-layer": "areas"
+    },
+    {
+      "user-type": "g_line",
+      "folder": "Paths",
+      "icon": "../icons/g_line.png",
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_line_number",
+      "folder": "Line Numbers",
+      "hide-labels": false,
+      "icon": "../icons/g_line_number.png",
+      "graphics": "../graphics/g_line_number.svg",
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_line_arrow",
+      "folder": "Arrows",
+      "hide-labels": true,
+      "icon": "../icons/g_line_arrow.png",
+      "graphics": "../graphics/g_line_arrow.svg",
+    },
+    {
+      "user-type": "g_sig_gyr",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_gyr.png",
+      "graphics": "../graphics/g_sig_gyr_short.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_gyr_long",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_gyr.png",
+      "graphics": "../graphics/g_sig_gyr_long.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_gyr_medium",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_gyr.png",
+      "graphics": "../graphics/g_sig_gyr_medium.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_ygy",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_ygy.png",
+      "graphics": "../graphics/g_sig_ygy.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_ygyr",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_ygyr.png",
+      "graphics": "../graphics/g_sig_ygyr_short.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_ygyr_medium",
+      "folder": "Signals",
+      "hide": true,
+      "icon": "../icons/g_sig_ygyr.png",
+      "graphics": "../graphics/g_sig_ygyr_medium.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_ygyr_long",
+      "folder": "Signals",
+      "hide": true,
+      "icon": "../icons/g_sig_ygyr.png",
+      "graphics": "../graphics/g_sig_ygyr_long.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_gr",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_gr.png",
+      "graphics": "../graphics/g_sig_gr.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_gr_ad",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_gr_ad.png",
+      "graphics": "../graphics/g_sig_gr_ad.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_yr",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_yr.png",
+      "graphics": "../graphics/g_sig_yr_short.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_yr_medium",
+      "folder": "Signals",
+      "hide": true,
+      "icon": "../icons/g_sig_yr.png",
+      "graphics": "../graphics/g_sig_yr_medium.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_yr_long",
+      "folder": "Signals",
+      "hide": true,
+      "icon": "../icons/g_sig_yr.png",
+      "graphics": "../graphics/g_sig_yr_long.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_calling_on",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_calling_on.png",
+      "graphics": "../graphics/g_sig_calling_on.svg",
+      "label-font": { "size": 11 },
+      "align-with-track": false,
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_sig_shunt_3",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_shunt_3.png",
+      "graphics": "../graphics/g_sig_shunt_3.svg",
+      "align-with-track": false,
+      "label-font": { "size": 11 },
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_sig_shunt_2",
+      "folder": "Signals",
+      "icon": "../icons/g_sig_shunt_2.png",
+      "graphics": "../graphics/g_sig_shunt_2.svg",
+      "label-font": { "size": 11 },
+      "align-with-track": false,
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_bslb",
+      "folder": "Block Section Limit Boards",
+      "hide-labels": true,
+      "icon": "../icons/g_bslb.png",
+      "graphics": "../graphics/g_bslb.svg"
+    },
+    {
+      "user-type": "g_stop_board",
+      "folder": "Stop Boards",
+      "hide-labels": true,
+      "icon": "../icons/g_stop_board.png",
+      "graphics": "../graphics/g_stop_board_guideline.svg"
+    },
+    {
+      "user-type": "g_station_boundary",
+      "folder": "Locations",
+      "icon": "../icons/g_station_boundary.png",
+      "hide-labels": true,
+      "graphics": "../graphics/g_station_boundary.svg",
+      "default-layer": "bottom"
+    },
+
+    ##########
+    # Points #
+    ##########
+    {
+      "user-type": "g_point",
+      "folder": "Points",
+      "hide": true,
+      "icon": "../icons/g_point.png",
+      "graphics": "../graphics/g_point.svg",
+      "label-font": { "size": 11 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_point_indicator",
+      "folder": "Point indicators",
+      "hide-labels": true,
+      "icon": "../icons/g_point_indicator.png",
+      "graphics": "../graphics/g_point_indicator.svg"
+    },
+    {
+      "user-type": "g_crossover",
+      "folder": "Areas",
+      "icon": "../icons/g_crossover.png",
+      "label-font": { "size": 11 },
+      "hide": true,
+      "default-layer": "areas"
+    },
+
+    {
+      "user-type": "g_overlap_end",
+      "folder": "Objects",
+      "hide": true,
+      "hide-labels": false,
+      "icon": "../icons/g_overlap_end.png",
+      "graphics": "../graphics/g_fringe_exit.svg"
+    },
+    {
+      "user-type": "g_route_button",
+      "folder": "Route Button",
+      "hide": false,
+      "hide-labels": false,
+      "icon": "../icons/g_route_button.png",
+      "graphics": "../graphics/g_route_button.svg",
+      "default-layer": "button"
+    },
+    {
+      "user-type": "g_shunt_route_button",
+      "folder": "Route Button",
+      "hide": false,
+      "hide-labels": false,
+      "icon": "../icons/g_shunt_route_button.png",
+      "graphics": "../graphics/g_shunt_route_button.svg",
+      "default-layer": "button"
+    },
+    {
+      "user-type": "g_shunt_name_route_button",
+      "folder": "Route Button",
+      "hide": false,
+      "hide-labels": false,
+      "icon": "../icons/g_shunt_name_route_button.png",
+      "graphics": "../graphics/g_shunt_name_route_button.svg",
+      "default-layer": "button"
+    },
+
+    {
+      "user-type": "g_dead_end",
+      "folder": "Dead Ends",
+      "hide-labels": true,
+      "icon": "../icons/g_dead_end.png",
+      "graphics": "../graphics/g_dead_end.svg",
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_sand_hump",
+      "folder": "Sand Humps",
+      "hide-labels": true,
+      "icon": "../icons/g_sand_hump.png",
+      "graphics": "../graphics/g_sand_hump.svg",
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_vdu_panel",
+      "folder": "Panels",
+      "icon": "../icons/g_vdu_panel.png",
+      "graphics": "../graphics/g_vdu_panel.svg"
+    },
+    {
+      "user-type": "g_crank_handle",
+      "folder": "Crank Handle",
+      "icon": "../icons/g_crank_handle.png",
+      "graphics": "../graphics/g_crank_handle.svg"
+    },
+
+    ###################
+    # Level crossings #
+    ###################
+    {
+      "user-type": "g_level_crossing",
+      "folder": "Level crossings",
+      "icon": "../icons/g_level_crossing.png",
+      "track-object-type": "g_level_crossing_track",
+      "graphics": "../graphics/g_level_crossing.svg"
+    },
+    {
+      "user-type": "g_level_crossing_track",
+      "folder": "Level crossings",
+      "icon": "../icons/g_level_crossing.png",
+      "hide": true,
+      "hide-labels": true,
+      "graphics": "../graphics/g_level_crossing_track.svg"
+    },
+
+    #########
+    # Paths #
+    #########
+    {
+      "user-type": "g_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "colors": {
+        "Requested": "#A0A0A0"
+      },
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_ap_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_aps_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_rt_path_set_path",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "colors": {
+        "LockedStable": "#008000",
+        "LockedVanishing": "#008000"
+      },
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_sh_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "colors": {
+        "Requested": "#808080"
+      },
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_co_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "colors": {
+        "Requested": "#808080"
+      },
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_d_sig2sig",
+      "folder": "Paths",
+      "hide": true,
+      "icon": "../icons/g_path.png",
+      "default-layer": "paths"
+    },
+
+    ##########################
+    # Kavach related objects #
+    ##########################
+    {
+      "user-type": "g_tin_section_fuchsia",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#ef115b",
+      "label-font": { "size": 12 },
+      "label-color": "#ef115b",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_pink",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#fa3f45",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_yellow",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#f4dd07",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_blue",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#0285f0",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_green",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#83f707",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_orange",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#ff8000",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_tin_section_teal",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "color": "#09f8dc",
+      "label-font": { "size": 12 },
+      "label-color": "#ff007f",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_area_non_kavach",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "hide-labels": true,
+      "color": "#606564",
+      "label-font": { "size": 12 },
+      "label-color": "#000000",
+      "default-layer": "tin"
+    },
+    {
+      "user-type": "g_berthing_line_section",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "hide-labels": true,
+      "color": "#ffffff",
+      "label-font": { "size": 12 },
+      "default-layer": "areas"
+    },
+    {
+      "user-type": "g_block_section",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "hide-labels": true,
+      "color": "#ffffff",
+      "label-font": { "size": 12 },
+      "default-layer": "areas"
+    },
+    {
+      "user-type": "g_station_section",
+      "folder": "Areas",
+      "icon": "../icons/g_tin_section.png",
+      "hide": true,
+      "hide-labels": true,
+      "color": "#ffffff",
+      "label-font": { "size": 12 },
+      "default-layer": "areas"
+    },
+    {
+      "user-type": "g_tag_signal_foot",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_signal_foot.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_exit",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_exit.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_tin_discrimination",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_tin_discrimination.svg",
+      "align-with-track": false,
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_normal",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_normal.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_normal_before_signal",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_normal.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_normal_tin_delimiting",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_normal.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_adjacent_line_left",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_tag_adjacent_line_left.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_adjacent_line_right",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_tag_adjacent_line_right.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_gate_left",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_tag_gate_left.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_gate_right",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_tag_gate_right.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_stop_tag_right",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_stop_tag_right.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_stop_tag_left",
+      "folder": "Tags",
+      "hide": true,
+      "graphics": "../graphics/g_stop_tag_left.svg",
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_tag_adjustment",
+      "folder": "Tags",
+      "icon": "../icons/g_tag_signal_foot.png",
+      "hide": true,
+      "graphics": "../graphics/g_tag_adjustment.svg",
+      "align-with-track": false,
+      "label-font": { "size": 8 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_position_arrow",
+      "folder": "Arrows",
+      "icon": "../icons/g_position_arrow.png",
+      "hide": true,
+      "hide-labels": true,
+      "graphics": "../graphics/g_position_arrow.svg",
+      "align-with-track": false,
+      "default-layer": "default"
+    },
+    {
+      "user-type": "g_distance_path",
+      "folder": "Distance",
+      "icon": "../icons/g_path.png",
+      "hide": true,
+      "hide-labels": true,
+      "default-layer": "paths"
+    },
+    {
+      "user-type": "g_distance_marker",
+      "folder": "Distance Markers",
+      "hide": true,
+      "label-orientation": "vertical",
+      "align-with-track": false,
+      "graphics": "../graphics/g_distance_marker.svg"
+    },
+    {
+      "user-type": "g_distance_label",
+      "folder": "Distance Labels",
+      "hide": true,
+      "align-with-track": false,
+      "graphics": "../graphics/g_distance_label.svg",
+      "label-font": { "size": 7 },
+      "default-layer": "top"
+    },
+    {
+      "user-type": "g_arrow_right",
+      "folder": "Arrows",
+      "hide": true,
+      "hide-labels": true,
+      "graphics": "../graphics/g_arrow_right.svg",
+    },
+    {
+      "user-type": "g_arrow_left",
+      "folder": "Arrows",
+      "hide": true,
+      "hide-labels": true,
+      "graphics": "../graphics/g_arrow_left.svg",
+    },
+
+  ]
+}

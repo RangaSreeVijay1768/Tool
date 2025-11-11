@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="40"
+   version="1.1"
+   id="svg831"
+   sodipodi:docname="g_dead_end.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   data-prover-ref-point="center-center"
+   data-prover-x-axis="horizontal"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata837">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs835" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1111"
+     id="namedview833"
+     showgrid="true"
+     inkscape:zoom="17.67767"
+     inkscape:cx="8.7398396"
+     inkscape:cy="22.174868"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg831"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <rect
+     style="fill:#000000;fill-opacity:1;stroke-width:0"
+     width="1.3211775"
+     height="17.554922"
+     x="7.3394113"
+     y="7.2225389"
+     id="rect824-6-4" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="bg"
+     transform="translate(4.6860468,-20.317442)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="track"
+     transform="translate(4.6860468,-20.317442)" />
+  <text
+     xml:space="preserve"
+     style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.377953"
+     x="-0.66894531"
+     y="37.730621"
+     id="text1"><tspan
+       sodipodi:role="line"
+       id="tspan1"
+       x="-0.66894531"
+       y="37.730621">DE</tspan></text>
+</svg>

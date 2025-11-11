@@ -1,0 +1,4 @@
+class STOP_BOARD {
+inherit DIRECTED_OBJECT DISTANCE_OBJECT;
+
+}

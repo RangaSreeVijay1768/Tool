@@ -1,0 +1,7 @@
+/_latexmk
+/db2ltx_images
+*.pdf
+*.html
+*.tex
+*.xml
+*.bibx

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<railyardConfig xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2010/12/Prover.iLock.RailyardObject.Config">
+  <typeConfigs>
+    <typeConfig>
+      <types>
+        <type>g_obj_location</type>
+      </types>
+      <attributeConfigs>
+        <attributeConfig>
+          <name>ID</name>
+          <label>Station ID</label>
+          <type>int</type>
+          <description>Five digit station ID number
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>station_code</name>
+          <label>Station code</label>
+          <type>string</type>
+          <description>Abbreviation of station or line name
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>tag_id_range</name>
+          <label>RFID tag ID range</label>
+          <type>string</type>
+          <description>RFID tag ID range on format 'x-y'
+          </description>
+          <default>1-1000</default>
+        </attributeConfig>
+        <attributeConfig>
+          <name>tin_id_range</name>
+          <label>TIN area ID range</label>
+          <type>string</type>
+          <description>TIN areas ID range on format 'x-y'
+          </description>
+          <default>1-1000</default>
+        </attributeConfig>
+      </attributeConfigs>
+    </typeConfig>
+    <typeConfig>
+      <types>
+        <type>g_sig_ygyr</type>
+        <type>g_sig_ygyr_medium</type>
+        <type>g_sig_ygyr_long</type>
+         <type>g_sig_gr</type>
+         <type>g_sig_gr_ad</type>
+      </types>
+      <attributeConfigs>
+        <attributeConfig>
+          <name>default_aspect</name>
+          <label>Default aspect</label>
+          <type>enum{R,Y,YY}</type>
+          <description>The default aspect of the signal
+          </description>
+          <default>R</default>
+        </attributeConfig>
+      </attributeConfigs>
+    </typeConfig>
+    <typeConfig>
+      <types>
+        <type>g_sig_yr</type>
+        <type>g_sig_yr_medium</type>
+        <type>g_sig_yr_long</type>
+        <type>g_sig_ygyr</type>
+        <type>g_sig_ygyr_medium</type>
+        <type>g_sig_ygyr_long</type>
+        <type>g_sig_gyr</type>
+        <type>g_sig_gyr_medium</type>
+        <type>g_sig_gyr_long</type>
+      </types>
+      <attributeConfigs>
+        <attributeConfig>
+          <name>is_automatic</name>
+          <label>Is automatic</label>
+          <type>bool</type>
+          <description>The signal is an automatic signal.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_semi_automatic</name>
+          <label>Is semi automatic</label>
+          <type>bool</type>
+          <description>The signal is a semi automatic signal.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_lock_line_clear</name>
+          <label>Is Lock Line Clear</label>
+          <type>bool</type>
+          <description>The signal is the line clear control by lock.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_speed_indicator</name>
+          <label>is_speed_indicator</label>
+          <type>bool</type>
+          <description>The signal is contains speed indicator.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_slot_indicator</name>
+          <label>is_slot_indicator</label>
+          <type>bool</type>
+          <description>The signal is contains slot indicator.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_gate_signal</name>
+          <label>is_gate_signal</label>
+          <type>bool</type>
+          <description>The signal is gate signal.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_auto_gate_signal</name>
+          <label>is_auto_gate_signal</label>
+          <type>bool</type>
+          <description>The signal is automatic gate signal.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_1</name>
+          <label>Has route indicator 1</label>
+          <type>bool</type>
+          <description>The signal has route indicator 1
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_2</name>
+          <label>Has route indicator 2</label>
+          <type>bool</type>
+          <description>The signal has route indicator 2
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_3</name>
+          <label>Has route indicator 3</label>
+          <type>bool</type>
+          <description>The signal has route indicator 3
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_4</name>
+          <label>Has route indicator 4</label>
+          <type>bool</type>
+          <description>The signal has route indicator 4
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_5</name>
+          <label>Has route indicator 5</label>
+          <type>bool</type>
+          <description>The signal has route indicator 5
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>has_route_indicator_6</name>
+          <label>Has route indicator 6</label>
+          <type>bool</type>
+          <description>The signal has route indicator 6
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_border_signal</name>
+          <label>is_border_signal</label>
+          <type>bool</type>
+          <description>The signal is a border signal
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_modified_semi_automatic</name>
+          <label>Is modified semi automatic</label>
+          <type>bool</type>
+          <description>The signal is a modified semi automatic signal.
+          </description>
+        </attributeConfig>
+      </attributeConfigs>
+    </typeConfig>
+
+    <!-- New g_sig_gyr signal added -->
+    <typeConfig>
+      <types>
+        <type>g_sig_gr</type>
+      </types>
+      <attributeConfigs>
+        <attributeConfig>
+          <name>is_lock_line_clear</name>
+          <label>Is Lock Line Clear</label>
+          <type>bool</type>
+          <description>The signal is the line clear control by lock.
+          </description>
+        </attributeConfig>
+        <attributeConfig>
+          <name>is_slot_indicator</name>
+          <label>is_slot_indicator</label>
+          <type>bool</type>
+          <description>The signal is contains slot indicator.
+          </description>
+        </attributeConfig>
+      </attributeConfigs>
+    </typeConfig>
+
+    <typeConfig>
+      <types>
+        <type>g_sig_calling_on</type>
+      </types>
+      <attributeConfigs>
+        <attributeConfig>
+          <name>field_bop_distance</name>
+          <label>Field BOP Distance</label>
+          <type>int</type>
+          <description>The distance from the signal to the block overlap point (in meters).
+          </description>
+        </attributeConfig>
+      </attributeConfigs>
+    </typeConfig>
+
+  </typeConfigs>
+</railyardConfig>

@@ -1,0 +1,15 @@
+﻿PlannerVersion = 5.40.1
+ProjectVersion = 
+PackageName = ir_kavach
+PackageVersion = dev
+DesignFileNameRelative = Prover-iLock-save\design.xml
+DesignDirNameRelative = Prover-iLock-save
+PartialEvalCacheDirNameRelative = Prover-iLock-save\pe-cache
+LastSave = 04-11-2025 14:25:58
+Creator = 
+Customer = 
+Created = 23-09-2025 15:43:58
+UseLayoutImporter = False
+Workflow = SingleStep
+WorkflowState = LayoutBegin
+LayoutEditorVersion = 2019

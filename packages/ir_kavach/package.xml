@@ -1,0 +1,63 @@
+<package>
+  <name>ir_kavach</name>
+  <version>dev</version>
+  <root>true
+    <upgrades version="0.1" advice="recommended" info="New file generation." />
+    <upgrades version="0.2" advice="recommended" info="Added more TOC sections." />
+    <upgrades version="0.3" advice="recommended" info="Various fixes." />
+    <upgrades version="0.3.1" advice="recommended" info="Bugfixes." />
+
+  </root>
+  <description>Indian Railways Kavach system data preparation package</description>
+  <dependencies>
+    <package name="Certification_LCF_Dump" version="5.0.3" />
+    <package name="gss_export" version="2.2.2"/>
+    <package name="lcf_utils" version="2.2.1" />
+    <package name="ilock_utils" version="3.1.5" />
+    <package name="iLock_Geography" version="7.0.6" />
+    <package name="debug_utils" version="3.1.1"/>
+    <package name="om_integration" version="2.6.2"/>
+    <package name="rewriting" version="1.9.5" />
+    <package name="variable_alias" version="1.6.6" />
+    <package name="iLock_SEIF" version="2.3"/>
+    <package name="iLock_CDP_doc_gen" version="3.2"/>
+    <package name="xlsxwriter" version="2.0.1"/>
+    <package name="excel" version="1.3.2" />
+    <package name="iLock_C_Generator" version="3.2.1" />
+    <package name="xlrd" version="1.2.0" />
+  </dependencies>
+  <sources>
+    <pispec path="OM" type="design"/>
+    <!-- <pispec path="GDS" type="design"/> -->
+    <pispec path="GTS" type="test"/>
+    <!-- <pispec path="GSS" type="safety"/> -->
+    <pispec path="GVS" type="visualization"/>
+  </sources>
+  <expects>
+    <application.version value="5.40.0+" />
+    <workflow value="singlestep" />
+    <layout.editor.background_color value="WhiteSmoke" />
+    <layout.editor.versions value="2019" />
+    <static_invariants.treatment value="safety_requirements" />
+    <design.true_points_enumerator.enabled value="true" />
+    <evaluator.optimization.tuple_quantification.enabled value="true" />
+    <evaluator.optimization.lifting.enabled value="true" />
+    <evaluator.optimization.reordering.enabled value="true" />
+    <evaluator.checks.predicate_signatures value="error" />
+    <evaluator.rewritings.eliminate_duplicate_terms value="true" />
+    <schemaViewer.style.default value="b" />
+    <simulator.debugger.results.show_all_descriptions value="true" />
+    <!--<simulator.autorun.testcase value="INIT.INITIALIZE_SYSTEM" />-->
+    <simulator.mode_menu.enabled value="true" />
+    <simulator.mqtt.config_paths value="simulation/io*.rjson" />
+    <verifier.version value="2015" />
+    <verifier.deviations.filename value="deviations.dv"/>
+    <verifier.debug_with_soft_constraints value="true" />
+    <verifier.split_universal_quantification value="true" />
+    <verifier.requirements.view value="Requirement view" />
+    <verifier.default_initial_value.boolean_equations value="false" />
+    <verifier.strategies value="'Induction' { 'conj' : -ind conj start 0 stop 3 timeout 120;'ind' : -ind conj start 0 stop 10 timeout 3600;'Ipol' : -ipol stop 10; };'Interpolation' { 'conj' : -ind conj start 0 stop 1 timeout 120;'ipol' : -ipol start 0 stop 10 timeout 3600; };" />
+    <message_handler.suppress value="Design-1001;Design-1029;Code-2018" />
+    <python.implementation value="ironpython3" />
+  </expects>
+</package>

@@ -1,0 +1,2112 @@
+
+nodes:
+  - {id: "@101", x: -1080, y: 620}
+  - {id: "@104", x: 3260, y: 20}
+  - {id: "@105", x: 14220, y: 40}
+  - {id: "@114", x: 840, y: 840}
+  - {id: "@115", x: 10080, y: 840}
+  - {id: "@124", x: 2600, y: 1040}
+  - {id: "@125", x: 5140, y: 1040}
+  - {id: "@146", x: 7840, y: 459}
+  - {id: "@203", x: -440, y: 441}
+  - {id: "@256", x: 440, y: 444}
+  - {id: "@276", x: 200, y: 443}
+  - {id: "@286", x: -200, y: 442}
+  - {id: "@293", x: 0, y: 443}
+  - {id: "@315", x: 1030, y: 444}
+  - {id: "@322", x: -951, y: 440}
+  - {id: "@338", x: 7999, y: 620}
+  - {id: "@340", x: 7999, y: 460}
+  - {id: "@342", x: -3090, y: 260}
+  - {id: "@345", x: -3090, y: 440}
+  - {id: "@347", x: 5309, y: 840}
+  - {id: "@349", x: 5319, y: 620}
+  - {id: "@353", x: 2700, y: 1040}
+  - {id: "@357", x: 4200, y: 451}
+  - {id: "@359", x: 1880, y: 840}
+  - {id: "@364", x: 1750, y: 840}
+  - {id: "@366", x: 2870, y: 448}
+  - {id: "@368", x: 1720, y: 840}
+  - {id: "@370", x: 540, y: 620}
+  - {id: "@373", x: 780, y: 820}
+  - {id: "@377", x: -920, y: 820}
+  - {id: "@379", x: 1080, y: 721}
+  - {id: "@381", x: 2919, y: 620}
+  - {id: "@383", x: 3449, y: 40}
+  - {id: "@384", x: 6180, y: 455}
+  - {id: "@387", x: 2520, y: 260}
+  - {id: "@389", x: 3401, y: 35}
+  - {id: "@392", x: 3449, y: 260}
+  - {id: "@397", x: 5940, y: 455}
+  - {id: "@408", x: 5299, y: 40}
+  - {id: "@412", x: 5309, y: 260}
+  - {id: "@414", x: 5309, y: 454}
+  - {id: "@422", x: 2970, y: 448}
+  - {id: "@428", x: 2940, y: 620}
+  - {id: "@434", x: -81, y: 260}
+  - {id: "@440", x: -71, y: 442}
+  - {id: "@446", x: 7270, y: 458}
+  - {id: "@448", x: -320, y: 260}
+  - {id: "@454", x: -1580, y: 440}
+  - {id: "@465", x: -1650, y: 440}
+  - {id: "@471", x: -1650, y: 260}
+  - {id: "@475", x: -940, y: 349}
+  - {id: "@477", x: -1720, y: 440}
+  - {id: "@479", x: -2920, y: 260}
+  - {id: "@482", x: -2330, y: 349}
+  - {id: "@484", x: -11501, y: 260}
+  - {id: "@486", x: -11499, y: 510}
+  - {id: "@488", x: -11430, y: 260}
+  - {id: "@494", x: 2929, y: 448}
+  - {id: "@502", x: -11430, y: 509}
+  - {id: "@504", x: -11430, y: 727}
+  - {id: "@508", x: -10741, y: 720}
+  - {id: "@512", x: -9400, y: 260}
+  - {id: "@514", x: -9380, y: 492}
+  - {id: "@516", x: -9370, y: 706}
+  - {id: "@518", x: -8440, y: 260}
+  - {id: "@520", x: -8430, y: 484}
+  - {id: "@524", x: -8420, y: 696}
+  - {id: "@526", x: -8551, y: 260}
+  - {id: "@530", x: -8549, y: 485}
+  - {id: "@532", x: -7849, y: 479}
+  - {id: "@536", x: -7841, y: 690}
+  - {id: "@538", x: -6310, y: 260}
+  - {id: "@540", x: -6310, y: 466}
+  - {id: "@546", x: -6300, y: 674}
+  - {id: "@548", x: -5040, y: 260}
+  - {id: "@550", x: -5020, y: 456}
+  - {id: "@552", x: -5090, y: 260}
+  - {id: "@553", x: -3190, y: 441}
+  - {id: "@555", x: -3120, y: 440}
+  - {id: "@558", x: -5069, y: 456}
+  - {id: "@560", x: -4050, y: 260}
+  - {id: "@562", x: -4050, y: 448}
+  - {id: "@564", x: -1770, y: 627}
+  - {id: "@566", x: -311, y: 620}
+  - {id: "@568", x: 2769, y: 1040}
+  - {id: "@572", x: 2950, y: 840}
+  - {id: "@574", x: 2740, y: 840}
+  - {id: "@576", x: 7999, y: 40}
+  - {id: "@578", x: 7999, y: 260}
+  - {id: "@579", x: 7999, y: 840}
+  - {id: "@581", x: 11289, y: 460}
+  - {id: "@583", x: 11279, y: 620}
+  - {id: "@585", x: 11299, y: 40}
+  - {id: "@587", x: 11299, y: 260}
+  - {id: "@589", x: 12530, y: 620}
+  - {id: "@591", x: 12540, y: 260}
+  - {id: "@593", x: 12540, y: 40}
+  - {id: "@595", x: 12760, y: 40}
+  - {id: "@597", x: 13920, y: 260}
+  - {id: "@600", x: 13280, y: 139}
+  - {id: "@602", x: 11259, y: 40}
+  - {id: "@604", x: 11249, y: 260}
+  - {id: "@606", x: 11249, y: 460}
+  - {id: "@608", x: 10060, y: 840}
+  - {id: "@610", x: 9920, y: 840}
+  - {id: "@612", x: 11200, y: 620}
+  - {id: "@614", x: 10620, y: 720}
+  - {id: "@617", x: 10240, y: 840}
+  - {id: "@619", x: 10070, y: 620}
+  - {id: "@621", x: 11360, y: 620}
+  - {id: "@623", x: 12480, y: 460}
+  - {id: "@626", x: -380, y: 826}
+  - {id: "@628", x: 12540, y: 460}
+  - {id: "@630", x: 14180, y: 40}
+  - {id: "@631", x: 11910, y: 541}
+  - {id: "@634", x: 15840, y: 460}
+  - {id: "@636", x: 12620, y: 460}
+  - {id: "@638", x: 13720, y: 620}
+  - {id: "@641", x: 15850, y: 620}
+  - {id: "@643", x: 13109, y: 531}
+  - {id: "@645", x: 13770, y: 620}
+  - {id: "@647", x: -10731, y: 503}
+  - {id: "@648", x: 13770, y: 460}
+  - {id: "@651", x: 19168, y: 260}
+  - {id: "@653", x: 14550, y: 620}
+  - {id: "@655", x: 19248, y: 260}
+  - {id: "@656", x: 14550, y: 460}
+  - {id: "@659", x: 19188, y: 460}
+  - {id: "@661", x: 15800, y: 620}
+  - {id: "@663", x: 19248, y: 460}
+  - {id: "@664", x: 15800, y: 460}
+  - {id: "@667", x: 20020, y: 620}
+  - {id: "@669", x: 16860, y: 460}
+  - {id: "@671", x: 20250, y: 460}
+  - {id: "@672", x: 16860, y: 620}
+  - {id: "@675", x: 21709, y: 460}
+  - {id: "@677", x: 17570, y: 460}
+  - {id: "@679", x: 21710, y: 260}
+  - {id: "@680", x: 17570, y: 620}
+  - {id: "@683", x: 17570, y: 260}
+  - {id: "@685", x: 22479, y: 620}
+  - {id: "@686", x: 18660, y: 460}
+  - {id: "@689", x: 18660, y: 620}
+  - {id: "@691", x: 21970, y: 460}
+  - {id: "@692", x: 18660, y: 260}
+  - {id: "@695", x: 2929, y: 1040}
+  - {id: "@697", x: 22710, y: 460}
+  - {id: "@698", x: 4210, y: 1040}
+  - {id: "@701", x: -12000, y: 514}
+  - {id: "@703", x: 22710, y: 620}
+  - {id: "@704", x: -12000, y: 732}
+  - {id: "@707", x: 4210, y: 840}
+  - {id: "@709", x: -12080, y: 514}
+  - {id: "@710", x: 4210, y: 620}
+  - {id: "@713", x: -244, y: 441}
+  - {id: "@715", x: 7560, y: 459}
+  - {id: "@716", x: 7550, y: 260}
+  - {id: "@718", x: 7439, y: 458}
+  - {id: "@719", x: -274, y: 827}
+  - {id: "@721", x: 14000, y: 260}
+  - {id: "@722", x: 22759, y: 460}
+  - {id: "@725", x: 22769, y: 620}
+  - {id: "@727", x: 19519, y: 260}
+  - {id: "@729", x: 4220, y: 451}
+  - {id: "@731", x: 21649, y: 260}
+  - {id: "@733", x: 4210, y: 260}
+  - {id: "@734", x: 21649, y: 460}
+  - {id: "@737", x: 20309, y: 460}
+  - {id: "@739", x: 4220, y: 40}
+  - {id: "@741", x: 26, y: 830}
+  - {id: "@743", x: -314, y: 826}
+  - {id: "@745", x: -144, y: 442}
+  - {id: "@747", x: -129, y: 260}
+  - {id: "@749", x: -158, y: 620}
+  - {id: "@751", x: -174, y: 827}
+  - {id: "@753", x: 20290, y: 620}
+  - {id: "@756", x: 7410, y: 620}
+  - {id: "@758", x: 7418, y: 840}
+  - {id: "@760", x: 3360, y: 1040}
+  - {id: "@761", x: 6220, y: 840}
+  - {id: "@764", x: -10790, y: 260}
+  - {id: "@766", x: 7530, y: 40}
+  - {id: "@767", x: -10780, y: 503}
+  - {id: "@770", x: -10790, y: 720}
+  - {id: "@778", x: -7870, y: 479}
+  - {id: "@781", x: -7870, y: 260}
+  - {id: "@784", x: -7870, y: 690}
+  - {id: "@86", x: -12720, y: 260}
+  - {id: "@87", x: 23860, y: 260}
+  - {id: "@89", x: -12700, y: 520}
+  - {id: "@90", x: 23860, y: 460}
+  - {id: "@92", x: 23860, y: 620}
+  - {id: "@93", x: -12700, y: 740}
+edges:
+  - {id: "@102", interactive: true, visible: true}
+  - {id: "@110", interactive: true, visible: true}
+  - {id: "@147", interactive: true, visible: true}
+  - {id: "@164", interactive: true, visible: true}
+  - {id: "@176", interactive: true, visible: true}
+  - {id: "@204", interactive: true, visible: true}
+  - {id: "@237", interactive: true, visible: true}
+  - {id: "@244", interactive: true, visible: true}
+  - {id: "@257", interactive: true, visible: true}
+  - {id: "@262", interactive: true, visible: true}
+  - {id: "@277", interactive: true, visible: true}
+  - {id: "@294", interactive: true, visible: true}
+  - {id: "@316", interactive: true, visible: true}
+  - {id: "@323", interactive: true, visible: true}
+  - {id: "@339", interactive: true, visible: true}
+  - {id: "@341", interactive: true, visible: true}
+  - {id: "@343", interactive: true, visible: true}
+  - {id: "@346", interactive: true, visible: true}
+  - {id: "@348", interactive: true, visible: true}
+  - {id: "@350", interactive: true, visible: true}
+  - {id: "@356", interactive: true, visible: true}
+  - {id: "@358", interactive: true, visible: true}
+  - {id: "@362", interactive: true, visible: true}
+  - {id: "@363", interactive: true, visible: true}
+  - {id: "@365", interactive: true, visible: true}
+  - {id: "@367", interactive: true, visible: true}
+  - {id: "@369", interactive: true, visible: true}
+  - {id: "@371", interactive: true, visible: true}
+  - {id: "@372", interactive: true, visible: true}
+  - {id: "@374", interactive: true, visible: true}
+  - {id: "@378", interactive: true, visible: true}
+  - {id: "@380", interactive: true, visible: true}
+  - {id: "@382", interactive: true, visible: true}
+  - {id: "@385", interactive: true, visible: true}
+  - {id: "@386", interactive: true, visible: true}
+  - {id: "@388", interactive: true, visible: true}
+  - {id: "@390", interactive: true, visible: true}
+  - {id: "@391", interactive: true, visible: true}
+  - {id: "@398", interactive: true, visible: true}
+  - {id: "@405", interactive: true, visible: true}
+  - {id: "@411", interactive: true, visible: true}
+  - {id: "@413", interactive: true, visible: true}
+  - {id: "@417", interactive: true, visible: true}
+  - {id: "@425", interactive: true, visible: true}
+  - {id: "@431", interactive: true, visible: true}
+  - {id: "@437", interactive: true, visible: true}
+  - {id: "@443", interactive: true, visible: true}
+  - {id: "@447", interactive: true, visible: true}
+  - {id: "@451", interactive: true, visible: true}
+  - {id: "@457", interactive: true, visible: true}
+  - {id: "@460", interactive: true, visible: true}
+  - {id: "@470", interactive: true, visible: true}
+  - {id: "@474", interactive: true, visible: true}
+  - {id: "@476", interactive: true, visible: true}
+  - {id: "@478", interactive: true, visible: true}
+  - {id: "@480", interactive: true, visible: true}
+  - {id: "@481", interactive: true, visible: true}
+  - {id: "@483", interactive: true, visible: true}
+  - {id: "@485", interactive: true, visible: true}
+  - {id: "@487", interactive: true, visible: true}
+  - {id: "@489", interactive: true, visible: true}
+  - {id: "@495", interactive: true, visible: true}
+  - {id: "@503", interactive: true, visible: true}
+  - {id: "@505", interactive: true, visible: true}
+  - {id: "@509", interactive: true, visible: true}
+  - {id: "@513", interactive: true, visible: true}
+  - {id: "@515", interactive: true, visible: true}
+  - {id: "@517", interactive: true, visible: true}
+  - {id: "@519", interactive: true, visible: true}
+  - {id: "@523", interactive: true, visible: true}
+  - {id: "@525", interactive: true, visible: true}
+  - {id: "@527", interactive: true, visible: true}
+  - {id: "@531", interactive: true, visible: true}
+  - {id: "@535", interactive: true, visible: true}
+  - {id: "@537", interactive: true, visible: true}
+  - {id: "@539", interactive: true, visible: true}
+  - {id: "@543", interactive: true, visible: true}
+  - {id: "@547", interactive: true, visible: true}
+  - {id: "@549", interactive: true, visible: true}
+  - {id: "@551", interactive: true, visible: true}
+  - {id: "@554", interactive: true, visible: true}
+  - {id: "@556", interactive: true, visible: true}
+  - {id: "@557", interactive: true, visible: true}
+  - {id: "@559", interactive: true, visible: true}
+  - {id: "@561", interactive: true, visible: true}
+  - {id: "@563", interactive: true, visible: true}
+  - {id: "@565", interactive: true, visible: true}
+  - {id: "@567", interactive: true, visible: true}
+  - {id: "@569", interactive: true, visible: true}
+  - {id: "@573", interactive: true, visible: true}
+  - {id: "@575", interactive: true, visible: true}
+  - {id: "@577", interactive: true, visible: true}
+  - {id: "@580", interactive: true, visible: true}
+  - {id: "@582", interactive: true, visible: true}
+  - {id: "@584", interactive: true, visible: true}
+  - {id: "@586", interactive: true, visible: true}
+  - {id: "@588", interactive: true, visible: true}
+  - {id: "@590", interactive: true, visible: true}
+  - {id: "@592", interactive: true, visible: true}
+  - {id: "@594", interactive: true, visible: true}
+  - {id: "@596", interactive: true, visible: true}
+  - {id: "@598", interactive: true, visible: true}
+  - {id: "@599", interactive: true, visible: true}
+  - {id: "@601", interactive: true, visible: true}
+  - {id: "@603", interactive: true, visible: true}
+  - {id: "@605", interactive: true, visible: true}
+  - {id: "@607", interactive: true, visible: true}
+  - {id: "@609", interactive: true, visible: true}
+  - {id: "@611", interactive: true, visible: true}
+  - {id: "@613", interactive: true, visible: true}
+  - {id: "@615", interactive: true, visible: true}
+  - {id: "@616", interactive: true, visible: true}
+  - {id: "@618", interactive: true, visible: true}
+  - {id: "@620", interactive: true, visible: true}
+  - {id: "@622", interactive: true, visible: true}
+  - {id: "@624", interactive: true, visible: true}
+  - {id: "@625", interactive: true, visible: true}
+  - {id: "@627", interactive: true, visible: true}
+  - {id: "@629", interactive: true, visible: true}
+  - {id: "@632", interactive: true, visible: true}
+  - {id: "@633", interactive: true, visible: true}
+  - {id: "@635", interactive: true, visible: true}
+  - {id: "@637", interactive: true, visible: true}
+  - {id: "@639", interactive: true, visible: true}
+  - {id: "@640", interactive: true, visible: true}
+  - {id: "@642", interactive: true, visible: true}
+  - {id: "@644", interactive: true, visible: true}
+  - {id: "@646", interactive: true, visible: true}
+  - {id: "@649", interactive: true, visible: true}
+  - {id: "@650", interactive: true, visible: true}
+  - {id: "@652", interactive: true, visible: true}
+  - {id: "@654", interactive: true, visible: true}
+  - {id: "@657", interactive: true, visible: true}
+  - {id: "@658", interactive: true, visible: true}
+  - {id: "@660", interactive: true, visible: true}
+  - {id: "@662", interactive: true, visible: true}
+  - {id: "@665", interactive: true, visible: true}
+  - {id: "@666", interactive: true, visible: true}
+  - {id: "@668", interactive: true, visible: true}
+  - {id: "@670", interactive: true, visible: true}
+  - {id: "@673", interactive: true, visible: true}
+  - {id: "@674", interactive: true, visible: true}
+  - {id: "@676", interactive: true, visible: true}
+  - {id: "@678", interactive: true, visible: true}
+  - {id: "@681", interactive: true, visible: true}
+  - {id: "@682", interactive: true, visible: true}
+  - {id: "@684", interactive: true, visible: true}
+  - {id: "@687", interactive: true, visible: true}
+  - {id: "@688", interactive: true, visible: true}
+  - {id: "@690", interactive: true, visible: true}
+  - {id: "@693", interactive: true, visible: true}
+  - {id: "@694", interactive: true, visible: true}
+  - {id: "@696", interactive: true, visible: true}
+  - {id: "@699", interactive: true, visible: true}
+  - {id: "@700", interactive: true, visible: true}
+  - {id: "@702", interactive: true, visible: true}
+  - {id: "@705", interactive: true, visible: true}
+  - {id: "@706", interactive: true, visible: true}
+  - {id: "@708", interactive: true, visible: true}
+  - {id: "@711", interactive: true, visible: true}
+  - {id: "@712", interactive: true, visible: true}
+  - {id: "@714", interactive: true, visible: true}
+  - {id: "@717", interactive: true, visible: true}
+  - {id: "@720", interactive: true, visible: true}
+  - {id: "@723", interactive: true, visible: true}
+  - {id: "@724", interactive: true, visible: true}
+  - {id: "@726", interactive: true, visible: true}
+  - {id: "@728", interactive: true, visible: true}
+  - {id: "@730", interactive: true, visible: true}
+  - {id: "@732", interactive: true, visible: true}
+  - {id: "@735", interactive: true, visible: true}
+  - {id: "@736", interactive: true, visible: true}
+  - {id: "@738", interactive: true, visible: true}
+  - {id: "@740", interactive: true, visible: true}
+  - {id: "@742", interactive: true, visible: true}
+  - {id: "@744", interactive: true, visible: true}
+  - {id: "@746", interactive: true, visible: true}
+  - {id: "@748", interactive: true, visible: true}
+  - {id: "@750", interactive: true, visible: true}
+  - {id: "@752", interactive: true, visible: true}
+  - {id: "@754", interactive: true, visible: true}
+  - {id: "@755", interactive: true, visible: true}
+  - {id: "@757", interactive: true, visible: true}
+  - {id: "@759", interactive: true, visible: true}
+  - {id: "@762", interactive: true, visible: true}
+  - {id: "@763", interactive: true, visible: true}
+  - {id: "@765", interactive: true, visible: true}
+  - {id: "@768", interactive: true, visible: true}
+  - {id: "@769", interactive: true, visible: true}
+  - {id: "@771", interactive: true, visible: true}
+  - {id: "@779", interactive: true, visible: true}
+  - {id: "@782", interactive: true, visible: true}
+  - {id: "@785", interactive: true, visible: true}
+  - {id: "@88", interactive: true, visible: true}
+  - {id: "@91", interactive: true, visible: true}
+  - {id: "@94", interactive: true, visible: true}
+objects:
+  -
+    id: " L1"
+    x: 4210
+    y: 1000
+    label-x: 4210
+    label-y: 985
+    drawing-dir: "right"
+  -
+    id: "101A"
+    x: 13720
+    y: 620
+    label-x: 13705
+    label-y: 575
+    drawing-dir: "right"
+  -
+    id: "101B"
+    x: 12620
+    y: 460
+    label-x: 12605
+    label-y: 485
+    drawing-dir: "right"
+  -
+    id: "102A"
+    x: 13920
+    y: 260
+    label-x: 13900
+    label-y: 215
+    drawing-dir: "right"
+  -
+    id: "102B"
+    x: 12760
+    y: 40
+    label-x: 12740
+    label-y: 65
+    drawing-dir: "right"
+  -
+    id: "103A"
+    x: 12480
+    y: 460
+    label-x: 12460
+    label-y: 485
+    drawing-dir: "right"
+  -
+    id: "103B"
+    x: 11360
+    y: 620
+    label-x: 11345
+    label-y: 655
+    drawing-dir: "right"
+  -
+    id: "104A"
+    x: 11200
+    y: 620
+    label-x: 11185
+    label-y: 645
+    drawing-dir: "right"
+  -
+    id: "104B"
+    x: 10080
+    y: 840
+    label-x: 10080
+    label-y: 850
+    drawing-dir: "right"
+  -
+    id: "111A"
+    x: 3401
+    y: 35
+    label-x: 3385
+    label-y: -10
+    drawing-dir: "right"
+  -
+    id: "111B"
+    x: 2520
+    y: 260
+    label-x: 2495
+    label-y: 230
+    drawing-dir: "right"
+  -
+    id: "112A"
+    x: 1720
+    y: 840
+    label-x: 1700
+    label-y: 870
+    drawing-dir: "right"
+  -
+    id: "112B"
+    x: 540
+    y: 620
+    label-x: 525
+    label-y: 645
+    drawing-dir: "right"
+  -
+    id: "113A"
+    x: -320
+    y: 260
+    label-x: -345
+    label-y: 285
+    drawing-dir: "right"
+  -
+    id: "113B"
+    x: -1580
+    y: 440
+    label-x: -1600
+    label-y: 460
+    drawing-dir: "right"
+  -
+    id: "114A"
+    x: -1720
+    y: 440
+    label-x: -1740
+    label-y: 395
+    drawing-dir: "right"
+  -
+    id: "114B"
+    x: -2920
+    y: 260
+    label-x: -2940
+    label-y: 290
+    drawing-dir: "right"
+  -
+    id: "121"
+    x: 840
+    y: 840
+    label-x: 825
+    label-y: 800
+    drawing-dir: "right"
+  -
+    id: "122A"
+    x: 2700
+    y: 1040
+    label-x: 2680
+    label-y: 1075
+    drawing-dir: "right"
+  -
+    id: "122B"
+    x: 1880
+    y: 840
+    label-x: 1870
+    label-y: 875
+    drawing-dir: "right"
+  -
+    id: "AS149"
+    x: 22769
+    y: 660
+    label-x: 22680
+    label-y: 675
+    drawing-dir: "left"
+  -
+    id: "AS150"
+    x: 21649
+    y: 219
+    label-x: 21700
+    label-y: 185
+    drawing-dir: "right"
+  -
+    id: "AS151"
+    x: 22759
+    y: 419
+    label-x: 22670
+    label-y: 385
+    drawing-dir: "left"
+  -
+    id: "AS152"
+    x: 21649
+    y: 429
+    label-x: 21705
+    label-y: 395
+    drawing-dir: "right"
+  -
+    id: "AS153"
+    x: 20309
+    y: 659
+    label-x: 20090
+    label-y: 655
+    drawing-dir: "left"
+  -
+    id: "AS154"
+    x: 19168
+    y: 229
+    label-x: 19198
+    label-y: 194
+    drawing-dir: "right"
+  -
+    id: "AS155"
+    x: 20309
+    y: 419
+    label-x: 20105
+    label-y: 410
+    drawing-dir: "left"
+  -
+    id: "AS156"
+    x: 19188
+    y: 419
+    label-x: 19335
+    label-y: 410
+    drawing-dir: "right"
+  -
+    id: "AS157"
+    x: -7841
+    y: 739
+    label-x: -7935
+    label-y: 760
+    drawing-dir: "left"
+  -
+    id: "AS158"
+    x: -8551
+    y: 229
+    label-x: -8460
+    label-y: 195
+    drawing-dir: "right"
+  -
+    id: "AS159"
+    x: -7851
+    y: 449
+    label-x: -7980
+    label-y: 410
+    drawing-dir: "left"
+  -
+    id: "AS160"
+    x: -8551
+    y: 449
+    label-x: -8465
+    label-y: 410
+    drawing-dir: "right"
+  -
+    id: "AS161"
+    x: -10741
+    y: 769
+    label-x: -10870
+    label-y: 785
+    drawing-dir: "left"
+  -
+    id: "AS162"
+    x: -11501
+    y: 229
+    label-x: -11425
+    label-y: 190
+    drawing-dir: "right"
+  -
+    id: "AS163"
+    x: -10731
+    y: 469
+    label-x: -10855
+    label-y: 430
+    drawing-dir: "left"
+  -
+    id: "AS164"
+    x: -11501
+    y: 479
+    label-x: -11425
+    label-y: 440
+    drawing-dir: "right"
+  -
+    id: "C- 4A/B/C"
+    x: -5071
+    y: 429
+    label-x: -5060
+    label-y: 390
+    drawing-dir: "right"
+  -
+    id: "C-1B/C"
+    x: 15850
+    y: 660
+    label-x: 15780
+    label-y: 670
+    drawing-dir: "left"
+  -
+    id: "C-2B/C"
+    x: -5091
+    y: 229
+    label-x: -5076
+    label-y: 194
+    drawing-dir: "right"
+  -
+    id: "C-3A/B/C"
+    x: 15840
+    y: 430
+    label-x: 15760
+    label-y: 395
+    drawing-dir: "left"
+  -
+    id: "DEAD END 1"
+    x: 5140
+    y: 1040
+    label-x: 5140
+    label-y: 1025
+    drawing-dir: "right"
+  -
+    id: "DEAD END 2"
+    x: -920
+    y: 820
+    label-x: -920
+    label-y: 805
+    drawing-dir: "right"
+  -
+    id: "DEAD END 3"
+    x: 14220
+    y: 40
+    label-x: 14220
+    label-y: 25
+    drawing-dir: "right"
+  -
+    id: "DOWN_DIRECTION"
+    x: 23780
+    y: 130
+    label-x: 23815
+    label-y: 115
+    drawing-dir: "right"
+  -
+    id: "L2"
+    x: 4210
+    y: 790
+    label-x: 4210
+    label-y: 775
+    drawing-dir: "right"
+  -
+    id: "L3"
+    x: 4210
+    y: 570
+    label-x: 4210
+    label-y: 555
+    drawing-dir: "right"
+  -
+    id: "L4"
+    x: 4220
+    y: 400
+    label-x: 4220
+    label-y: 385
+    drawing-dir: "right"
+  -
+    id: "L5"
+    x: 4210
+    y: 200
+    label-x: 4210
+    label-y: 185
+    drawing-dir: "right"
+  -
+    id: "L6"
+    x: 4220
+    y: -10
+    label-x: 4220
+    label-y: -25
+    drawing-dir: "right"
+  -
+    id: "LC56-1"
+    x: -144
+    y: 442
+    label-x: -144
+    label-y: 442
+    drawing-dir: "right"
+  -
+    id: "LC56-2"
+    x: -129
+    y: 260
+    label-x: -129
+    label-y: 260
+    drawing-dir: "right"
+  -
+    id: "LC56-3"
+    x: -158
+    y: 620
+    label-x: -158
+    label-y: 620
+    drawing-dir: "right"
+  -
+    id: "LC56-4"
+    x: -174
+    y: 827
+    label-x: -174
+    label-y: 827
+    drawing-dir: "right"
+  -
+    id: "MADPUR"
+    x: 6220
+    y: 1040
+    label-x: 6195
+    label-y: 1075
+    drawing-dir: "right"
+  -
+    id: "S1"
+    x: 15850
+    y: 660
+    label-x: 15610
+    label-y: 650
+    drawing-dir: "left"
+  -
+    id: "S10"
+    x: 11249
+    y: 419
+    label-x: 11320
+    label-y: 380
+    drawing-dir: "right"
+  -
+    id: "S11"
+    x: 2950
+    y: 889
+    label-x: 2880
+    label-y: 905
+    drawing-dir: "left"
+  -
+    id: "S12"
+    x: 11259
+    y: -1
+    label-x: 11315
+    label-y: -40
+    drawing-dir: "right"
+  -
+    id: "S14"
+    x: 9920
+    y: 799
+    label-x: 10005
+    label-y: 789
+    drawing-dir: "right"
+  -
+    id: "S2"
+    x: -5091
+    y: 229
+    label-x: -4870
+    label-y: 219
+    drawing-dir: "right"
+  -
+    id: "S3"
+    x: 15840
+    y: 430
+    label-x: 15595
+    label-y: 420
+    drawing-dir: "left"
+  -
+    id: "S4"
+    x: -5071
+    y: 429
+    label-x: -4850
+    label-y: 419
+    drawing-dir: "right"
+  -
+    id: "S7"
+    x: 2970
+    y: 489
+    label-x: 2875
+    label-y: 505
+    drawing-dir: "left"
+  -
+    id: "S8"
+    x: 11249
+    y: 209
+    label-x: 11325
+    label-y: 175
+    drawing-dir: "right"
+  -
+    id: "S9"
+    x: 2940
+    y: 580
+    label-x: 2840
+    label-y: 590
+    drawing-dir: "left"
+  -
+    id: "SH11"
+    x: 2950
+    y: 889
+    label-x: 2960
+    label-y: 880
+    drawing-dir: "left"
+  -
+    id: "SH16"
+    x: -380
+    y: 800
+    label-x: -380
+    label-y: 765
+    drawing-dir: "right"
+  -
+    id: "SH17"
+    x: 2929
+    y: 1099
+    label-x: 2894
+    label-y: 1114
+    drawing-dir: "left"
+  -
+    id: "SM's OFFICE (E,I)"
+    x: 6220
+    y: 980
+    label-x: 6175
+    label-y: 1005
+    drawing-dir: "right"
+  -
+    id: "UP_DIRECTION"
+    x: 23800
+    y: 110
+    label-x: 23685
+    label-y: 105
+    drawing-dir: "left"
+  -
+    id: "g_delim_track_circuit-100"
+    x: 5309
+    y: 260
+    label-x: 5309
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-101"
+    x: 5309
+    y: 449
+    label-x: 5309
+    label-y: 434
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-102"
+    x: 11910
+    y: 540
+    label-x: 11910
+    label-y: 525
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-103"
+    x: 3449
+    y: 259
+    label-x: 3449
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-104"
+    x: 2929
+    y: 449
+    label-x: 2929
+    label-y: 434
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-105"
+    x: 2919
+    y: 620
+    label-x: 2919
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-107"
+    x: 13770
+    y: 620
+    label-x: 13770
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-108"
+    x: 5309
+    y: 839
+    label-x: 5309
+    label-y: 824
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-109"
+    x: 5319
+    y: 619
+    label-x: 5319
+    label-y: 604
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-110"
+    x: 13770
+    y: 460
+    label-x: 13770
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-113"
+    x: 14550
+    y: 620
+    label-x: 14550
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-114"
+    x: 14550
+    y: 460
+    label-x: 14550
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-116"
+    x: 7999
+    y: 259
+    label-x: 7999
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-117"
+    x: 7999
+    y: 39
+    label-x: 7999
+    label-y: 24
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-118"
+    x: 15800
+    y: 620
+    label-x: 15800
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-119"
+    x: 15800
+    y: 460
+    label-x: 15800
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-122"
+    x: 16860
+    y: 460
+    label-x: 16860
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-123"
+    x: 16860
+    y: 620
+    label-x: 16860
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-126"
+    x: 17570
+    y: 460
+    label-x: 17570
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-127"
+    x: 17570
+    y: 620
+    label-x: 17570
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-128"
+    x: 17570
+    y: 260
+    label-x: 17570
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-129"
+    x: 18660
+    y: 460
+    label-x: 18660
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-13"
+    x: 14180
+    y: 40
+    label-x: 14180
+    label-y: 25
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-130"
+    x: 18660
+    y: 620
+    label-x: 18660
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-131"
+    x: 18660
+    y: 260
+    label-x: 18660
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-136"
+    x: 22479
+    y: 619
+    label-x: 22479
+    label-y: 604
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-140"
+    x: 21709
+    y: 459
+    label-x: 21709
+    label-y: 444
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-146"
+    x: 2769
+    y: 1039
+    label-x: 2769
+    label-y: 1024
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-157"
+    x: 20290
+    y: 620
+    label-x: 20290
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-16"
+    x: 1080
+    y: 720
+    label-x: 1080
+    label-y: 705
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-164"
+    x: -10790
+    y: 260
+    label-x: -10790
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-165"
+    x: 7999
+    y: 619
+    label-x: 7999
+    label-y: 604
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-166"
+    x: -10780
+    y: 500
+    label-x: -10780
+    label-y: 485
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-167"
+    x: -10790
+    y: 720
+    label-x: -10790
+    label-y: 705
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-173"
+    x: 11299
+    y: 39
+    label-x: 11299
+    label-y: 24
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-174"
+    x: -7870
+    y: 480
+    label-x: -7870
+    label-y: 465
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-175"
+    x: -7870
+    y: 260
+    label-x: -7870
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-176"
+    x: -7870
+    y: 690
+    label-x: -7870
+    label-y: 675
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-179"
+    x: 11289
+    y: 459
+    label-x: 11289
+    label-y: 444
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-18"
+    x: 19248
+    y: 459
+    label-x: 19248
+    label-y: 444
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-180"
+    x: 11279
+    y: 619
+    label-x: 11279
+    label-y: 604
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-19"
+    x: 19248
+    y: 259
+    label-x: 19248
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-2"
+    x: 14000
+    y: 260
+    label-x: 14000
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-20"
+    x: 19519
+    y: 259
+    label-x: 19519
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-21"
+    x: 20020
+    y: 620
+    label-x: 20020
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-22"
+    x: 20250
+    y: 460
+    label-x: 20250
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-23"
+    x: 21710
+    y: 260
+    label-x: 21710
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-24"
+    x: -940
+    y: 350
+    label-x: -940
+    label-y: 335
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-25"
+    x: 21970
+    y: 460
+    label-x: 21970
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-26"
+    x: 22710
+    y: 460
+    label-x: 22710
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-27"
+    x: 22710
+    y: 620
+    label-x: 22710
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-30"
+    x: -2330
+    y: 350
+    label-x: -2330
+    label-y: 335
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-35"
+    x: -11430
+    y: 260
+    label-x: -11430
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-36"
+    x: 7999
+    y: 839
+    label-x: 7999
+    label-y: 824
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-37"
+    x: -11430
+    y: 510
+    label-x: -11430
+    label-y: 495
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-39"
+    x: 7999
+    y: 459
+    label-x: 7999
+    label-y: 444
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-40"
+    x: -11430
+    y: 730
+    label-x: -11430
+    label-y: 715
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-43"
+    x: -9400
+    y: 260
+    label-x: -9400
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-44"
+    x: -9380
+    y: 490
+    label-x: -9380
+    label-y: 475
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-45"
+    x: -9370
+    y: 710
+    label-x: -9370
+    label-y: 695
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-46"
+    x: -8440
+    y: 260
+    label-x: -8440
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-47"
+    x: -8430
+    y: 480
+    label-x: -8430
+    label-y: 465
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-48"
+    x: -8420
+    y: 700
+    label-x: -8420
+    label-y: 685
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-5"
+    x: 1750
+    y: 840
+    label-x: 1750
+    label-y: 825
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-53"
+    x: -6310
+    y: 260
+    label-x: -6310
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-54"
+    x: -6310
+    y: 470
+    label-x: -6310
+    label-y: 455
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-56"
+    x: -5040
+    y: 260
+    label-x: -5040
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-57"
+    x: -5020
+    y: 460
+    label-x: -5020
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-62"
+    x: -4050
+    y: 260
+    label-x: -4050
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-63"
+    x: -4050
+    y: 450
+    label-x: -4050
+    label-y: 435
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-64"
+    x: -1770
+    y: 630
+    label-x: -1770
+    label-y: 615
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-68"
+    x: 2740
+    y: 840
+    label-x: 2740
+    label-y: 825
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-70"
+    x: 11299
+    y: 259
+    label-x: 11299
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-71"
+    x: 13109
+    y: 529
+    label-x: 13109
+    label-y: 514
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-72"
+    x: 12530
+    y: 620
+    label-x: 12530
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-73"
+    x: 12540
+    y: 260
+    label-x: 12540
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-74"
+    x: 12540
+    y: 40
+    label-x: 12540
+    label-y: 25
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-77"
+    x: 13280
+    y: 140
+    label-x: 13280
+    label-y: 125
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-82"
+    x: -71
+    y: 439
+    label-x: -71
+    label-y: 424
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-83"
+    x: -81
+    y: 259
+    label-x: -81
+    label-y: 244
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-86"
+    x: 10060
+    y: 840
+    label-x: 10060
+    label-y: 825
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-89"
+    x: -311
+    y: 619
+    label-x: -311
+    label-y: 604
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-91"
+    x: 10070
+    y: 620
+    label-x: 10070
+    label-y: 605
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-92"
+    x: -1650
+    y: 440
+    label-x: -1650
+    label-y: 425
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-93"
+    x: -1650
+    y: 260
+    label-x: -1650
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-95"
+    x: 12540
+    y: 460
+    label-x: 12540
+    label-y: 445
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-96"
+    x: -3090
+    y: 260
+    label-x: -3090
+    label-y: 245
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-97"
+    x: -3090
+    y: 440
+    label-x: -3090
+    label-y: 425
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-98"
+    x: 3449
+    y: 39
+    label-x: 3449
+    label-y: 24
+    drawing-dir: "right"
+  -
+    id: "g_delim_track_circuit-99"
+    x: 5299
+    y: 40
+    label-x: 5299
+    label-y: 25
+    drawing-dir: "right"
+  -
+    id: "g_line_arrow-1"
+    x: 7560
+    y: 420
+    label-x: 7560
+    label-y: 405
+    drawing-dir: "right"
+  -
+    id: "g_line_arrow-2"
+    x: 7550
+    y: 220
+    label-x: 7550
+    label-y: 205
+    drawing-dir: "right"
+  -
+    id: "g_line_arrow-3"
+    x: 7439
+    y: 419
+    label-x: 7439
+    label-y: 404
+    drawing-dir: "left"
+  -
+    id: "g_line_arrow-4"
+    x: 7410
+    y: 580
+    label-x: 7410
+    label-y: 565
+    drawing-dir: "left"
+  -
+    id: "g_line_arrow-5"
+    x: 7418
+    y: 799
+    label-x: 7418
+    label-y: 784
+    drawing-dir: "left"
+  -
+    id: "g_line_arrow-6"
+    x: 3360
+    y: 1080
+    label-x: 3360
+    label-y: 1065
+    drawing-dir: "right"
+  -
+    id: "g_line_arrow-7"
+    x: 7530
+    y: 0
+    label-x: 7530
+    label-y: -15
+    drawing-dir: "right"
+  -
+    id: "g_station_boundary-1"
+    x: -11520
+    y: 230
+    label-x: -11520
+    label-y: 215
+    drawing-dir: "left"
+  -
+    id: "g_station_boundary-2"
+    x: -11511
+    y: 489
+    label-x: -11511
+    label-y: 474
+    drawing-dir: "left"
+  -
+    id: "g_station_boundary-3"
+    x: -10720
+    y: 480
+    label-x: -10720
+    label-y: 465
+    drawing-dir: "right"
+  -
+    id: "g_station_boundary-4"
+    x: -10730
+    y: 740
+    label-x: -10730
+    label-y: 725
+    drawing-dir: "right"
+  -
+    id: "g_station_boundary-5"
+    x: 21630
+    y: 240
+    label-x: 21630
+    label-y: 225
+    drawing-dir: "left"
+  -
+    id: "g_station_boundary-6"
+    x: 21630
+    y: 430
+    label-x: 21630
+    label-y: 415
+    drawing-dir: "left"
+  -
+    id: "g_station_boundary-7"
+    x: 22780
+    y: 660
+    label-x: 22780
+    label-y: 645
+    drawing-dir: "right"
+  -
+    id: "g_station_boundary-8"
+    x: 22770
+    y: 430
+    label-x: 22770
+    label-y: 415
+    drawing-dir: "right"
+areas:
+  -
+    id: "10/AS155T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 17140
+    label-y: 420
+    root: "@670"
+  -
+    id: "10/AS163T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -11760
+    label-y: 430
+    root: "@702"
+  -
+    id: "101AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 12990
+    label-y: 590
+    root: "@590"
+  -
+    id: "101BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 13060
+    label-y: 430
+    root: "@637"
+  -
+    id: "102AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 13400
+    label-y: 290
+    root: "@592"
+  -
+    id: "102BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 13320
+    label-y: 0
+    root: "@596"
+  -
+    id: "103AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 11900
+    label-y: 420
+    root: "@582"
+  -
+    id: "103BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 11900
+    label-y: 640
+    root: "@622"
+  -
+    id: "104T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 10640
+    label-y: 580
+    root: "@620"
+  -
+    id: "111T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 1760
+    label-y: 220
+    root: "@437"
+  -
+    id: "112AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 850
+    label-y: 850
+    root: "@244"
+  -
+    id: "112BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 1790
+    label-y: 580
+    root: "@371"
+  -
+    id: "113AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -1030
+    label-y: 220
+    root: "@474"
+  -
+    id: "113BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -1000
+    label-y: 460
+    root: "@457"
+  -
+    id: "114AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -2560
+    label-y: 400
+    root: "@346"
+  -
+    id: "114BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -2220
+    label-y: 220
+    root: "@480"
+  -
+    id: "122T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 2150
+    label-y: 810
+    root: "@362"
+  -
+    id: "12T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 11920
+    label-y: 0
+    root: "@586"
+  -
+    id: "153BT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 20100
+    label-y: 630
+    root: "@668"
+  -
+    id: "1AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 16320
+    label-y: 580
+    root: "@642"
+  -
+    id: "1T1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 15080
+    label-y: 580
+    root: "@654"
+  -
+    id: "1T2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 14110
+    label-y: 580
+    root: "@646"
+  -
+    id: "2AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -5760
+    label-y: 220
+    root: "@539"
+  -
+    id: "2T1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -4560
+    label-y: 210
+    root: "@549"
+  -
+    id: "2T2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -3680
+    label-y: 210
+    root: "@561"
+  -
+    id: "3AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 16320
+    label-y: 430
+    root: "@635"
+  -
+    id: "3T1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 15090
+    label-y: 430
+    root: "@657"
+  -
+    id: "3T2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 14120
+    label-y: 420
+    root: "@649"
+  -
+    id: "42T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -3660
+    label-y: 400
+    root: "@563"
+  -
+    id: "4AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -5750
+    label-y: 420
+    root: "@543"
+  -
+    id: "4T1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -4560
+    label-y: 400
+    root: "@551"
+  -
+    id: "7/AS160T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -7220
+    label-y: 430
+    root: "@535"
+  -
+    id: "7T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 1770
+    label-y: 400
+    root: "@316"
+  -
+    id: "8 TT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -11730
+    label-y: 200
+    root: "@88"
+  -
+    id: "8T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 11920
+    label-y: 220
+    root: "@588"
+  -
+    id: "8XT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 16320
+    label-y: 220
+    root: "@724"
+  -
+    id: "9AT"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -990
+    label-y: 650
+    root: "@102"
+  -
+    id: "9T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -7190
+    label-y: 650
+    root: "@537"
+  -
+    id: "AS145T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 23080
+    label-y: 580
+    root: "@726"
+  -
+    id: "AS147/152T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 23060
+    label-y: 410
+    root: "@723"
+  -
+    id: "AS149T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 21110
+    label-y: 580
+    root: "@754"
+  -
+    id: "AS150 T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 23080
+    label-y: 220
+    root: "@682"
+  -
+    id: "AS151/156T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 21090
+    label-y: 420
+    root: "@738"
+  -
+    id: "AS153T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 17150
+    label-y: 580
+    root: "@673"
+  -
+    id: "AS154T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 21080
+    label-y: 220
+    root: "@728"
+  -
+    id: "AS157T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -9990
+    label-y: 670
+    root: "@509"
+  -
+    id: "AS158T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -7240
+    label-y: 200
+    root: "@782"
+  -
+    id: "AS159/164T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -10000
+    label-y: 450
+    root: "@650"
+  -
+    id: "AS161T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -11720
+    label-y: 690
+    root: "@705"
+  -
+    id: "AS162T"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: -10000
+    label-y: 210
+    root: "@765"
+  -
+    id: "DLT1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 4690
+    label-y: 0
+    root: "@740"
+  -
+    id: "DLT2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 6520
+    label-y: -10
+    root: "@411"
+  -
+    id: "DLT3"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 9630
+    label-y: 0
+    root: "@577"
+  -
+    id: "DMT1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 4690
+    label-y: 230
+    root: "@736"
+  -
+    id: "DMT2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 6530
+    label-y: 220
+    root: "@413"
+  -
+    id: "DMT3"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 9630
+    label-y: 220
+    root: "@164"
+  -
+    id: "LC56"
+    area-type: "level crossing"
+    label-x: -110
+    label-y: -185
+    start-x: -100
+    start-y: -120
+    end-x: -180
+    end-y: 900
+    track-objects: ["LC56-1", "LC56-2", "LC56-3", "LC56-4"]
+  -
+    id: "MLT1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 4690
+    label-y: 420
+    root: "@730"
+  -
+    id: "MLT2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 6540
+    label-y: 400
+    root: "@385"
+  -
+    id: "MLT3"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 9640
+    label-y: 400
+    root: "@341"
+  -
+    id: "ULT1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 9640
+    label-y: 790
+    root: "@580"
+  -
+    id: "ULT2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 6540
+    label-y: 800
+    root: "@762"
+  -
+    id: "ULT3"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 4670
+    label-y: 780
+    root: "@708"
+  -
+    id: "UMT1"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 9640
+    label-y: 580
+    root: "@339"
+  -
+    id: "UMT2"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 6540
+    label-y: 590
+    root: "@350"
+  -
+    id: "UMT3"
+    area-type: "delimited"
+    delimiter-types: ["g_delim_track_circuit"]
+    label-x: 4690
+    label-y: 570
+    root: "@711"
+paths:
+  - {id: "DN LOOP", label-x: 7448, label-y: -14}
+  - {id: "DN MAIN", label-x: 7460, label-y: 210}
+  - {id: "GOODS SIDING", label-x: 3262, label-y: 1072}
+  - {id: "MID LINE", label-x: 7468, label-y: 407}
+  - {id: "UP LOOP", label-x: 7462, label-y: 783}
+  - {id: "UP MAIN", label-x: 7475, label-y: 570}
+comments:
+  -
+    x: 13755
+    y: -26
+    width: 301
+    height: 20
+    text: "123M (P.T TO DE) OVER RUN LINE (NO STABLING)"
+view:
+  x: 21352
+  y: 20
+  zoom: 0.699999988079071
+  track-grid-size: 20
+  background-images:
+    -
+      alias: "MADPUR( SI 11557  ALT-B)_page-0001.jpg"
+      x: -14508
+      y: -5636
+      show: "always"
+      opacity: 0.379999995231628
+      rotation: 0
+      scale: 1

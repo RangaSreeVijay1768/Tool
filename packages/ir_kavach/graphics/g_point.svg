@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="22"
+   height="14"
+   viewBox="0 0 5.8208337 3.7041668"
+   version="1.1"
+   id="svg8"
+   sodipodi:docname="g_point.svg"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)"
+   data-prover-x-axis="horizontal">
+  <defs
+     id="defs2">
+    <inkscape:path-effect
+       is_visible="true"
+       id="path-effect4591"
+       effect="spiro" />
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect946"
+       is_visible="true" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect884"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect880"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect828"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="83.898328"
+     inkscape:cx="19.437364"
+     inkscape:cy="8.9079061"
+     inkscape:document-units="px"
+     inkscape:current-layer="g4549"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="948"
+     inkscape:window-y="1450"
+     inkscape:window-maximized="1"
+     units="px"
+     inkscape:snap-nodes="false"
+     inkscape:snap-others="false" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="symbol"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-108.37455,-132.81803)"
+     data-prover-overlays="symbol"
+     style="display:inline">
+    <ellipse
+       style="opacity:1;fill:#888888;fill-opacity:1;fill-rule:nonzero;stroke:#888888;stroke-width:0.84666401;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path1418"
+       cx="111.28497"
+       cy="134.67012"
+       rx="0.23812632"
+       ry="0.23812635" />
+  </g>
+  <g
+     style="display:inline"
+     data-prover-overlays="Background"
+     transform="translate(-108.37455,-132.81803)"
+     id="g832"
+     inkscape:groupmode="layer"
+     inkscape:label="Background" />
+  <g
+     inkscape:label="DetectedNormal"
+     inkscape:groupmode="layer"
+     id="g834"
+     transform="translate(-108.37455,-132.81803)"
+     data-prover-overlays="DetectedNormal"
+     style="display:inline">
+    <rect
+       y="134.4016"
+       x="109.82581"
+       height="0.53704798"
+       width="2.9447582"
+       id="rect838-5"
+       style="display:inline;opacity:1;fill:#888888;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.25670037;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     style="display:inline"
+     data-prover-overlays="PlacedNormal"
+     transform="translate(-108.37455,-132.81803)"
+     id="g840"
+     inkscape:groupmode="layer"
+     inkscape:label="PlacedNormal">
+    <rect
+       y="134.40553"
+       x="109.82976"
+       height="0.52916509"
+       width="2.9104159"
+       id="rect838"
+       style="opacity:1;fill:#ffa500;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     inkscape:label="MoveNormal"
+     inkscape:groupmode="layer"
+     id="g844"
+     transform="translate(-108.37455,-132.81803)"
+     data-prover-overlays="MoveNormal"
+     style="display:inline">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.21166667;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 114.12511,133.56006 -0.31649,0.61957 -0.56398,-0.28808"
+       id="path938"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.21166667;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 113.80862,134.17963 c -0.0426,-0.20763 -0.12942,-0.40608 -0.25298,-0.57829 -0.10475,-0.146 -0.23574,-0.27311 -0.38482,-0.37343"
+       id="path944"
+       inkscape:connector-curvature="0"
+       inkscape:path-effect="#path-effect4591"
+       inkscape:original-d="m 113.80862,134.17963 c -0.32372,-0.27272 0.0713,-0.3057 -0.25298,-0.57829 -0.3243,-0.27257 -0.36242,-0.37543 -0.38482,-0.37343"
+       sodipodi:nodetypes="ccc" />
+  </g>
+  <g
+     style="display:inline"
+     data-prover-overlays="Locked"
+     transform="translate(-108.37455,-132.81803)"
+     id="g952"
+     inkscape:groupmode="layer"
+     inkscape:label="Locked">
+    <rect
+       style="opacity:1;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:#28170b;stroke-width:0;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect954"
+       width="0.79374921"
+       height="0.79374915"
+       x="111.54955"
+       y="135.5829" />
+  </g>
+  <g
+     inkscape:label="DetectedReverse"
+     inkscape:groupmode="layer"
+     id="g973"
+     transform="translate(-108.37455,-132.81803)"
+     data-prover-overlays="DetectedReverse"
+     style="display:inline">
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.26458335;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 108.90372,134.40553 h 2.11666 v 0 l 1.11125,-1.11125 0.37181,0.41249 -0.16946,0.17078 -1.04901,1.05715 h -2.38125 z"
+       id="path4539"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccc" />
+  </g>
+  <g
+     style="display:inline"
+     data-prover-overlays="PlacedReverse"
+     transform="translate(-108.37455,-132.81803)"
+     id="g4543"
+     inkscape:groupmode="layer"
+     inkscape:label="PlacedReverse">
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path4541"
+       d="m 108.90372,134.40553 h 2.11666 v 0 l 1.11125,-1.11125 0.36866,0.40303 -1.21532,1.23739 h -2.38125 z"
+       style="fill:#ffa500;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke" />
+  </g>
+  <g
+     style="display:inline"
+     data-prover-overlays="MoveReverse"
+     transform="translate(-108.37455,-132.81803)"
+     id="g4549"
+     inkscape:groupmode="layer"
+     inkscape:label="MoveReverse">
+    <path
+       inkscape:connector-curvature="0"
+       id="path4545"
+       d="m 113.98666,133.41252 -0.69156,-0.076 -0.0692,0.62951"
+       style="fill:none;stroke:#000000;stroke-width:0.21166667;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:original-d="m 113.29826,133.38698 c 0.50875,-0.98959 0.16189,0.18327 0.413,0.52446 0.2511,0.3412 0.11068,0.51664 0.10768,0.53884"
+       inkscape:path-effect="#path-effect946"
+       inkscape:connector-curvature="0"
+       id="path4547"
+       d="m 113.29826,133.38698 c 0.17972,0.13539 0.32353,0.31801 0.413,0.52446 0.0734,0.16932 0.11035,0.35432 0.10768,0.53884"
+       style="fill:none;stroke:#000000;stroke-width:0.21166667;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:nodetypes="ccc" />
+  </g>
+</svg>

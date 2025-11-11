@@ -1,0 +1,252 @@
+# This file configures how PiSPEC parameters are populated. An example
+# configuration rule may look like:
+#
+#    { dest-param: "PATH@po_normal",
+#      lcf-table: "t_normal_in_path",
+#      table-cols: ["path", "point"] }
+#
+# This says that the parameter po_normal of the PiSPEC class PATH shall be
+# populated with the contents of the table "t_normal_in_path", by taking
+# the "path" and "point" columns from that table. The "table-cols" field
+# is optional and defaults to all columns of the table in the order they
+# are defined.
+{
+  format: "LCF2Par-cfg-2.0",
+  par-rules: [
+
+    { dest-param: "DIRECTED_OBJECT@directed_to",
+      lcf-table: "t_associated_direction"
+    },
+
+    { dest-param: "PATH@containing_path",
+      lcf-table: "t_path_containing_path"
+    },
+
+    { dest-param: "PATH@prefix_path",
+      lcf-table: "t_prefix_path"
+    },
+
+    { dest-param: "PATH@next_path",
+      lcf-table: "t_next_route"
+    },
+
+    { dest-param: "ROUTE@component_paths",
+      lcf-table: "t_component_paths"
+    },
+
+    { dest-param: "PATH@po_reverse",
+      lcf-table: "t_reverse_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@block",
+      lcf-table: "t_path_intersects_area"
+    },
+
+    { dest-param: "PATH_OBJECT@po_facing",
+      lcf-table: "t_facing_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@po_trailing",
+      lcf-table: "t_trailing_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@objects_in_path",
+      lcf-table: "t_object_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@si_trailing",
+      lcf-table: "t_trailing_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@si_facing",
+      lcf-table: "t_facing_in_path"
+    },
+
+    { dest-param: "PATH@po_normal",
+      lcf-table: "t_normal_in_path"
+    },
+
+    { dest-param: "PATH_OBJECT@node_start_obj",
+      lcf-table: "t_node_start_obj"
+    },
+
+    { dest-param: "PATH_OBJECT@node_end_obj",
+      lcf-table: "t_node_end_obj"
+    },
+
+    { dest-param: "TRACK_CIRCUIT@points",
+      lcf-table: "t_area_contains_obj"
+    },
+
+    { dest-param: "TRACK_CIRCUIT@adjacent",
+      lcf-table: "t_area_after_area"
+      },
+
+    { dest-param: "AREA@block_inside",
+      lcf-table: "t_area_contains_area"
+    },
+
+    { dest-param: "DIRECTED_RFID@area_after",
+      lcf-table: "t_area_after_object"
+    },
+    { dest-param: "DIRECTED_RFID@area_before",
+      lcf-table: "t_area_before_object"
+    },
+
+    # parameters that are not used in SAFETY_PROGRAM
+    { dest-param: "AREA@obj_border",
+      lcf-table: "t_obj_border"
+    },
+
+    { dest-param: "AREA@obj_inside",
+      lcf-table: "t_obj_inside"
+    },
+
+    { dest-param: "AREA@obj_inside_outside",
+      lcf-table: "t_obj_inside_outside"
+    },
+
+    { dest-param: "AREA@block_inside_outside",
+      lcf-table: "t_block_inside_outside"
+    },
+
+    { dest-param: "ORDINAL@next_ordinal",
+      lcf-table: "t_next_ordinal"
+    },
+
+    { dest-param: "PATH@follows_tc_tc",
+      lcf-table: "t_follows_tc_tc"
+    },
+
+    { dest-param: "PATH@follows_tc_tc_transitive",
+      lcf-table: "t_follows_tc_tc_transitive"
+    },
+
+    { dest-param: "ROUTE@gts_route_iter",
+      lcf-table: "t_gts_route_iter"
+    },
+
+    { dest-param: "ROUTE@leaving_track",
+      lcf-table: "t_area_following_path"
+    },
+
+    { dest-param: "ROUTE@destination_track",
+      lcf-table: "t_last_area_in_path"
+    },
+
+    { dest-param: "ROUTE@start_track",
+      lcf-table: "t_area_preceding_path"
+    },
+
+    { dest-param: "ROUTE@isolation_point_normal",
+      lcf-table: "t_isolation_point_normal"
+    },
+
+    { dest-param: "ROUTE@isolation_point_reverse",
+      lcf-table: "t_isolation_point_reverse"
+    },
+
+    { dest-param: "ROUTE@overlap_cfg",
+      lcf-table: "t_main_route_overlap"
+    },
+
+    { dest-param: "ROUTE@route_button",
+      lcf-table: "t_route_button"
+    },
+
+    { dest-param: "PATH@area_in_path",
+      lcf-table: "t_area_in_path"
+    },
+
+    { dest-param: "DIRECTION@positive",
+      lcf-table: "t_positive"
+    },
+
+    { dest-param: "RFID@id",
+      lcf-table: "t_identifier",
+      table-cols: ["object"],
+      return-col: "identifier",
+      default: -1
+    },
+    { dest-param: "TIN@id",
+      lcf-table: "t_identifier",
+      table-cols: ["object"],
+      return-col: "identifier",
+      default: -1
+    },
+    { dest-param: "LOCATION_OBJECT@id",
+      lcf-table: "t_identifier",
+      table-cols: ["object"],
+      return-col: "identifier",
+      default: -1
+    },
+
+    { dest-param: "POINT@logic_par",
+      lcf-table: "t_ID"
+    },
+    { dest-param: "CROSSOVER@logic_par",
+      lcf-table: "t_ID"
+    },
+    { dest-param: "CROSSOVER@points",
+      lcf-table: "t_crossover_point"
+    },
+
+    { dest-param: "MAIN_SIGNAL@is_advanced_starter",
+      lcf-table: "t_advanced_starter"
+    },
+
+    { dest-param: "SIGNAL@is_home_signal",
+      lcf-table: "t_home_signal"
+    },
+
+    { dest-param: "SIGNAL@coplaced_tag",
+      lcf-table: "t_coplaced_tag"
+    },
+
+    { dest-param: "DISTANCE_OBJECT@distance",
+      lcf-table: "t_distances",
+      table-cols: ["d_obj"],
+      return-col: "distance",
+      default: -1
+    },
+    { dest-param: "DISTANCE_PATH@length",
+      lcf-table: "t_length",
+      table-cols: ["path"],
+      return-col: "length",
+      default: -1
+    },
+    { dest-param: "LINE@line_number",
+      lcf-table: "t_line_number",
+      table-cols: ["line"],
+      return-col: "line_number",
+      default: -1
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_1",
+      lcf-table: "t_has_route_indicator_1"
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_2",
+      lcf-table: "t_has_route_indicator_2"
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_3",
+      lcf-table: "t_has_route_indicator_3"
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_4",
+      lcf-table: "t_has_route_indicator_4"
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_5",
+      lcf-table: "t_has_route_indicator_5"
+    },
+    { dest-param: "MAIN_SIGNAL@has_route_indicator_6",
+      lcf-table: "t_has_route_indicator_6"
+    },
+    { dest-param: "MAIN_SIGNAL@is_automatic",
+      lcf-table: "t_is_automatic"
+    },
+    { dest-param: "MAIN_SIGNAL@is_modified_semi_automatic",
+      lcf-table: "t_is_modified_semi_automatic"
+    },
+    { dest-param: "MAIN_SIGNAL@is_semi_automatic",
+      lcf-table: "t_is_semi_automatic"
+    }
+  ]
+}

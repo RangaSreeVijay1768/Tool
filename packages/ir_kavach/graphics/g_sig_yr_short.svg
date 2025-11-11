@@ -1,0 +1,161 @@
+<!--
+This file has been created by merging svg files using command
+    svg_merge.py g_auto_generated.svg temp.svg
+Do not modify this file! -->
+<svg:svg xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" width="60" height="250" version="1.1" id="svg847" sodipodi:docname="g_auto_generated.svg" inkscape:version="1.3 (0e150ed6c4, 2023-07-21)" data-prover-x-axis="vertical" data-prover-direction-mode="rotate" data-prover-ref-point="custom">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1920" inkscape:window-height="1171" id="namedview849" showgrid="true" inkscape:zoom="2.1489057" inkscape:cx="-36.762897" inkscape:cy="111.45207" inkscape:window-x="-9" inkscape:window-y="-7" inkscape:window-maximized="1" inkscape:current-layer="layer1" inkscape:snap-page="true" inkscape:snap-perpendicular="true" inkscape:snap-tangential="true" inkscape:pagecheckerboard="false" fit-margin-left="1" fit-margin-top="1" fit-margin-bottom="1" fit-margin-right="1" inkscape:showpageshadow="2" inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid snapvisiblegridlinesonly="true" enabled="true" dotted="false" originy="0" originx="0" id="grid4520" type="xygrid" spacingy="1" spacingx="1" units="px" visible="true"/>
+  </sodipodi:namedview>
+  <svg:metadata id="metadata853">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+      </cc:Work>
+    </rdf:RDF>
+  </svg:metadata>
+  <svg:defs id="defs851"/>
+  <svg:g inkscape:groupmode="layer" id="layer1" inkscape:label="Invisible" data-prover-overlays="Invisible">
+    <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.377953;stroke-linecap:round;stroke-linejoin:bevel" x="126.94938" y="11.569613" id="text1" transform="rotate(73.482765)"><svg:tspan sodipodi:role="line" id="tspan1" x="126.94938" y="11.569613">AUTOMATICALLY GENERATED. DO NOT EDIT.</svg:tspan></svg:text>
+  </svg:g>
+<svg:g transform="translate(-1.0036383,-7.8902683)" inkscape:groupmode="layer" id="layer1" inkscape:label="symbol,Base" style="display:inline" data-prover-overlays="symbol,Base">
+    <svg:g id="g21" inkscape:label="short_pole" transform="matrix(1,0,0,2.3764532,-1.3162171,-175.62875)" style="display:inline">
+      <svg:path style="display:inline;fill:#666666;fill-opacity:1;stroke:#020000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 40.985421,124.89027 H 51.021855" id="path18" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:path style="display:inline;fill:#666666;fill-opacity:1;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 46.003638,124.89027 v -18" id="path19" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    </svg:g>
+    <svg:g id="g20" transform="translate(-1.3921166,-36.583642)" inkscape:label="main_lamps" style="display:inline">
+      <svg:circle r="10" cy="88.079605" cx="46.07959" id="path872-2-5" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
+      <svg:circle r="10" cy="108.13895" cx="46.07959" id="path872-2-7-7" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
+      <svg:path style="display:inline;fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 36.086483,109.9546 c 20,0 20,0 20,0" id="path867-7" inkscape:connector-curvature="0"/>
+      <svg:path style="display:inline;fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 36.086483,105.95461 c 20,0 20,0 20,0" id="path869-3" inkscape:connector-curvature="0"/>
+      <svg:path style="display:inline;fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 39.336483,81.267115 53.384055,95.314687" id="path1174-0-6" inkscape:connector-curvature="0"/>
+      <svg:path style="fill:#550000;stroke-width:1.33333;stroke-linecap:round;stroke-linejoin:bevel" d="m 46.234503,57.793057 c -0.08013,1.03191 -0.05422,0.464794 -0.05422,1.702258" id="path1"/>
+    </svg:g>
+    <svg:g id="g3" style="display:none;fill:none;fill-opacity:1" transform="translate(27.4807,24.543287)" inkscape:label="calling_on">
+      <svg:path style="display:inline;fill:#666666;stroke:#020000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 12.962977,183.34698 H 23.999411" id="path4835-6" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 46.003638,207.89027 -0.02532,-76.8564" id="path4549-0-6" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" transform="translate(-27.4807,-24.543287)"/>
+      <svg:rect style="display:inline;fill:#ffffff;fill-opacity:1;stroke-width:1.33333;stroke-linecap:round;stroke-linejoin:bevel" id="rect20" width="20.054497" height="11.516902" x="36.570381" y="141.07501" transform="translate(-28.066741,-15.238852)"/>
+      <svg:path style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="M 8.5036383,136.34007 V 127.0032" id="path869-3-4" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:path style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 56.625284,151.60902 -8.14e-4,-9.36697" id="path869-3-4-6" inkscape:connector-curvature="0" transform="translate(-28.066741,-15.238852)" sodipodi:nodetypes="cc"/>
+      <svg:path d="M 8.5036383,127.0032 A 10.027049,10.027053 0 0 1 18.530684,116.97615 10.027049,10.027053 0 0 1 28.557729,127.0032" fill="none" stroke="#000000" stroke_width="2" id="path1-7-7" style="display:inline;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-dasharray:none"/>
+      <svg:path d="M 28.557728,136.34007 A 10.027049,10.027053 0 0 1 18.530688,146.36712 10.027049,10.027053 0 0 1 8.5036383,136.34007" fill="none" stroke="#000000" stroke_width="2" id="path1-7-7-2" style="display:inline;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-dasharray:none"/>
+      <svg:ellipse cy="147.06152" cx="37.944305" id="path872-2-6" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:0.899998;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="4.9718904" ry="4.894968" transform="translate(-19.413214,-15.318333)"/>
+      <svg:path style="display:inline;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.899998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.591705,143.72683 6.984299,6.87624" id="path1174-0-8" inkscape:connector-curvature="0" transform="translate(-19.413214,-15.318333)"/>
+      <svg:circle cy="161.24026" cx="18.566376" id="path872-2-7-7-1" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" r="7.1375561"/>
+      <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="13.421399" y="166.18422" id="text5">
+        <svg:tspan sodipodi:role="line" id="tspan5" x="13.421399" y="166.18422">C</svg:tspan>
+      </svg:text>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g1" inkscape:label="symbol:has_route_indicator_6=True" data-prover-overlays="symbol:has_route_indicator_6=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.857837,30.032177 43.840573,21.13387" id="path4549-0-6-4-8-2-6-0-0" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path4549-0-6-4-8" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" inkscape:label="path4549-0-6-4-8"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g13" inkscape:label="symbol:has_route_indicator_5=True" data-prover-overlays="symbol:has_route_indicator_5=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 55.857837,21.032177 43.840573,21.13387" id="path4549-0-6-4-8-2-6" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path13" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g11" inkscape:label="symbol:has_route_indicator_4=True" data-prover-overlays="symbol:has_route_indicator_4=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path14" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 43.840573,21.13387 53.857837,12.032177" id="path4549-0-6-4-8-2-6-0-6" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g12" inkscape:label="symbol:has_route_indicator_3=True" data-prover-overlays="symbol:has_route_indicator_3=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path15" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 33.857837,30.032177 43.840573,21.13387" id="path4549-0-6-4-8-2-6-0-6-2" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g10" inkscape:label="symbol:has_route_indicator_2=True" data-prover-overlays="symbol:has_route_indicator_2=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path16" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 43.840573,21.13387 31.857837,21.032177" id="path4549-0-6-4-8-2" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g6" inkscape:label="symbol:has_route_indicator_1=True" data-prover-overlays="symbol:has_route_indicator_1=True" style="display:inline">
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 43.836898,33.361516 0.0037,-12.227646" id="path17" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+    <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 43.840573,21.13387 33.857837,12.032177" id="path4549-0-6-4-8-2-6-0" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer2" inkscape:label="symbol:has_shunt=True" style="display:inline" data-prover-overlays="symbol:has_shunt=True"/>
+  <svg:g inkscape:groupmode="layer" id="g18" inkscape:label="symbol:is_automatic=True" style="display:inline" data-prover-overlays="symbol:is_automatic=True" transform="translate(55.377021,-36.181205)">
+    <svg:g id="g2" transform="translate(-26.396872,20.999596)" style="display:inline">
+      <svg:circle cy="111.97503" cx="14.516128" id="circle1" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:0.924888;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" r="7.1375561"/>
+      <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="10.230391" y="116.31246" id="text1">
+        <svg:tspan sodipodi:role="line" id="tspan1" x="10.230391" y="116.31246">A</svg:tspan>
+      </svg:text>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer10" inkscape:label="symbol:is_lock_line_clear=True" data-prover-overlays="symbol:is_lock_line_clear=True">
+    <svg:g id="g32" transform="translate(13.665159,11.150597)">
+      <svg:rect style="display:inline;fill:#ffffff;stroke-width:1.03463" id="rect28" width="10.230487" height="12.141707" x="-33.648994" y="115.62022" transform="matrix(0.92526878,0,0,0.84667453,56.739771,22.245115)"/>
+      <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="-32.891129" y="128.43559" id="text28" transform="matrix(0.92526878,0,0,1.0301569,56.503122,-2.0237434)">
+        <svg:tspan sodipodi:role="line" id="tspan28" x="-32.891129" y="128.43559">B</svg:tspan>
+      </svg:text>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer23" inkscape:label="symbol:is_gate_signal=True" data-prover-overlays="symbol:is_gate_signal=True">
+    <svg:g id="g3-5" style="display:inline" transform="matrix(0.88392453,0,0,0.89273249,37.659736,36.193013)">
+      <svg:g id="g29-2" transform="matrix(0.92526878,0,0,0.92526878,-6.6724087,-6.5021449)" style="display:inline">
+        <svg:circle cy="111.97503" cx="14.516128" id="circle29-7" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:0.924888;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" r="7.1375561"/>
+        <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="9.6165609" y="115.90324" id="text29-6">
+          <svg:tspan sodipodi:role="line" id="tspan29-1" x="9.6165609" y="115.90324" style="font-size:11.8923px">G</svg:tspan>
+          <svg:tspan sodipodi:role="line" x="9.6165609" y="132.56985" id="tspan5-5"/>
+        </svg:text>
+      </svg:g>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer24" inkscape:label="symbol:is_auto_gate_signal=True" data-prover-overlays="symbol:is_auto_gate_signal=True">
+    <svg:g id="g9-2" transform="translate(-25.415445,-4.7893972)" style="display:inline">
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:0.936704;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 46.741314,120.90886 -0.02362,-7.65716" id="path4549-0-6-2-3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:0.936702;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 68.586808,120.4131 -21.711692,0.0234" id="path4549-0-6-0-2" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:g id="g8-2" transform="matrix(0.93103418,0,0,0.94240864,33.197146,0.68375741)">
+        <svg:circle cy="111.97503" cx="14.516128" id="path872-2-7-7-1-4-1" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:0.924888;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" r="7.1375561"/>
+        <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.06301px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;opacity:0.99;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="8.1455069" y="114.39479" id="text5-9-6">
+          <svg:tspan sodipodi:role="line" id="tspan8-8" x="8.1455069" y="114.39479" style="font-size:9.06301px">AG</svg:tspan>
+        </svg:text>
+      </svg:g>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer9" inkscape:label="symbol:is_speed_indicator=True" data-prover-overlays="symbol:is_speed_indicator=True">
+    <svg:g id="g31" transform="translate(13.87743,40.03748)">
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:0.953598;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 29.733931,110.09198 -22.5154513,0.0234" id="path4549-0-6-0-9" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" inkscape:transform-center-x="-22.211933" inkscape:transform-center-y="-2.6757681"/>
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:0.936704;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 46.758378,142.73731 -0.02362,-7.65716" id="path4549-0-6-2-8" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" transform="translate(-39.077089,-32.687921)"/>
+      <svg:path sodipodi:type="star" style="fill:#000000" id="path23" inkscape:flatsided="false" sodipodi:sides="3" sodipodi:cx="7.4781036" sodipodi:cy="96.74205" sodipodi:r1="5.3912077" sodipodi:r2="2.697823" sodipodi:arg1="2.6174668" sodipodi:arg2="3.6646643" inkscape:rounded="0" inkscape:randomized="0" d="m 2.8106023,99.440115 2.3304073,-4.045745 2.3342525,-4.043527 2.3385135,4.041064 2.3346714,4.043286 -4.6689213,0.0047 z" inkscape:transform-center-x="0.99398445" inkscape:transform-center-y="-0.99398897" transform="matrix(1.4235401,0,0,1.4235401,-3.060506,-38.634483)"/>
+      <svg:path sodipodi:type="star" style="fill:#f2f2f2" id="path26" inkscape:flatsided="false" sodipodi:sides="3" sodipodi:cx="-15.261044" sodipodi:cy="89.424362" sodipodi:r1="4.8641558" sodipodi:r2="2.4340801" sodipodi:arg1="0.52359878" sodipodi:arg2="1.5707963" inkscape:rounded="0" inkscape:randomized="0" d="m -11.048561,91.85644 -4.212482,0.002 -4.212483,-0.002 2.104507,-3.649118 2.107975,-3.647116 2.107976,3.647116 z" inkscape:transform-center-y="-1.5280501" transform="matrix(1.2721158,0,0,1.2576154,26.985801,-13.350276)"/>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="g19" inkscape:label="symbol:is_semi_automatic=True" style="display:inline" data-prover-overlays="symbol:is_semi_automatic=True">
+    <svg:g id="g9" transform="translate(6.6715244,-36.249623)" style="display:inline">
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 13.531361,122.78161 -0.02537,-8.1251" id="path4549-0-6-2" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:path style="display:inline;fill:#666666;stroke:#0b0b0b;stroke-width:0.999998;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 36.995047,122.25555 -23.319973,0.0248" id="path4549-0-6-0" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <svg:g id="g8" transform="translate(-1.0160833,-4.790545)">
+        <svg:circle cy="111.97503" cx="14.516128" id="path872-2-7-7-1-4" style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#0b0b0b;stroke-width:0.924888;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" r="7.1375561"/>
+        <svg:text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" x="10.230391" y="116.31246" id="text5-9">
+          <svg:tspan sodipodi:role="line" id="tspan8" x="10.230391" y="116.31246">A</svg:tspan>
+        </svg:text>
+      </svg:g>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer18" inkscape:label="symbol:is_slot_indicator=True" data-prover-overlays="symbol:is_slot_indicator=True">
+    <svg:g id="g5" transform="matrix(1.2899538,0.83886721,-1.11497,1.1161734,142.90448,64.469297)">
+      <svg:rect style="fill:#000000;stroke-width:1.22973" id="rect1" width="0.44925299" height="5.938015" x="-43.529873" y="47.045113" transform="matrix(0.98852889,0.15103192,-0.00576794,0.99998337,0,0)"/>
+      <svg:rect style="fill:#000000;stroke-width:1.23914" id="rect4" width="0.44925299" height="5.9431429" x="-42.122219" y="47.039989" transform="matrix(0.98852889,0.15103192,-0.00576794,0.99998337,0,0)"/>
+      <svg:rect style="fill:#000000;stroke-width:1.39975" id="rect5" width="1.8569123" height="0.36635777" x="-43.529873" y="52.983128" transform="matrix(0.98852889,0.15103192,-0.00576794,0.99998337,0,0)"/>
+    </svg:g>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer12" inkscape:label="ApproachLocked,ApproachLockedBlink" data-prover-overlays="ApproachLocked,ApproachLockedBlink" style="display:inline" transform="translate(5.5,17.718752)">
+    <svg:rect style="display:inline;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="rect26" width="9.9333344" height="9.474947" x="33.265308" y="85.691132" inkscape:label="short_pole"/>
+  </svg:g>
+  <svg:g data-prover-overlays="Base" transform="translate(-1.0036383,-7.8902683)" inkscape:label="Base" id="layer5" inkscape:groupmode="layer" style="display:inline">
+    <svg:circle r="10" cy="19.890268" cx="13.003638" id="path872-2-0" style="display:none;fill:#1a0909;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
+    <svg:circle r="10" cy="39.949623" cx="13.003638" id="path872-2-7-2" style="display:none;fill:#1a0909;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
+  </svg:g>
+  <svg:g transform="translate(-1.0036383,-7.8902683)" inkscape:groupmode="layer" id="layer3" inkscape:label="Red" style="display:inline" data-prover-overlays="Red">
+    <svg:circle style="display:inline;fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:1;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="path4795-5-4-5" cx="44.672749" cy="71.241959" r="5.4016819"/>
+  </svg:g>
+  <svg:g data-prover-overlays="Yellow" transform="translate(-1.0036383,-7.8902683)" inkscape:label="Yellow" id="layer11" inkscape:groupmode="layer" style="display:inline">
+    <svg:circle style="display:inline;fill:#ffff00;fill-opacity:1;stroke:none;stroke-width:1;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="circle20" cx="44.687477" cy="51.153622" r="5.4016819"/>
+  </svg:g>
+  <svg:g inkscape:groupmode="layer" id="layer6" inkscape:label="symbol:is_fog_signal=True" style="display:inline" data-prover-overlays="symbol:is_fog_signal=True"/>
+  <svg:g inkscape:groupmode="layer" id="layer4" inkscape:label="Refpoint" data-prover-overlays="Refpoint" data-prover-ref-point="True" style="display:inline">
+    <svg:g id="g25" inkscape:label="short_pole" style="display:inline" transform="translate(-1.3162174,-26.356832)">
+      <svg:path style="fill:#550000;stroke:#ff0000;stroke-width:0.133333;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1" d="m 44,140 2,2.00752" id="path24"/>
+      <svg:path style="fill:#550000;stroke:#ff0000;stroke-width:0.133333;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1" d="m 46,140 -2,2.00752" id="path25"/>
+    </svg:g>
+  </svg:g>
+</svg:svg>

@@ -1,0 +1,228 @@
+# This file describes how secondary LCF tables are to be calculated.
+# A table method calculates a new LCF table based  on the railyard
+# and/or other LCF tables. See the iLock_Geography for a description
+# of available table methods.
+{
+  format: "LCF2Tab-cfg-2.0",
+  table-types: [],
+  methods: [
+    # Core tables
+    { table: "t_associated_direction",
+      method: "AssociatedDirectionT",
+      args: {}
+    },
+
+    { table: "t_path_containing_path",
+      method: "PathContainingPathT",
+      args: { prefix: false, suffix: false, strict: false}
+    },
+
+    { table: "t_prefix_path",
+      method: "PathContainingPathT",
+      args: { prefix: true, suffix: false, strict: false, sameDir: true}
+    },
+
+    { table: "t_next_route",
+      method: "NextPathT",
+      args: {}
+    },
+
+    { table:  "t_path_intersects_area",
+      method: "PathIntersectsAreaT",
+      args: {}
+    },
+
+    { table: "t_facing_in_path",
+      method: "ObjectInPathT",
+      args: {facing: true}
+    },
+
+    { table: "t_trailing_in_path",
+      method: "ObjectInPathT",
+      args: {facing: false}
+    },
+
+    { table: "t_object_in_path",
+      method: "ObjectInPathT",
+      args: {}
+    },
+
+    { table: "t_area_in_path",
+      method: "PathIntersectsAreaT",
+      args: {}
+    },
+
+    { table: "t_object_in_area",
+      method: "ObjectInAreaT",
+      args: {}
+    },
+
+    { table: "t_area_after_object",
+      method: "AreaAtSignalT",
+      args: {}
+    },
+
+    { table: "t_area_after_area",
+      method: "AreaAfterAreaT",
+      args: {}
+    },
+
+    { table: "t_area_before_object",
+      method: "AreaAtSignalT",
+      args: {after: false}
+    },
+
+    { table: "t_all",
+      method: "DomainT",
+      args: { type: "BaseType" } },
+
+    { table: "t_normal_in_path",
+      method: "SwitchInPathT",
+      args: {diverging: false}
+    },
+
+    { table: "t_reverse_in_path",
+      method: "SwitchInPathT",
+      args: {diverging: true}
+    },
+    { table: "t_area_in_area",
+      method: "AreaInAreaT",
+      args: {}
+    },
+    { table: "t_positive",
+      method: "PositiveT",
+      args: {}
+    },
+    { table: "t_last_area_in_path",
+      method: "NthAreaInPathT",
+      args: { "areaUserTypes": ["g_area_track_circuit"],
+              "nthArea": -1}
+    },
+
+    # Derived tables
+    { table: "t_ID",
+      method: "ColumnProductT",
+      args: { table: "t_all",
+              selectCols: ["ry_obj", "ry_obj"] }
+    },
+    { table: "t_area_contains_area",
+      method: "FilterProjectT",
+      args: { table: "t_area_in_area",
+              projectCols: ["area2", "area1"]
+            }
+    },
+    { table: "t_area_contains_obj",
+      method: "FilterProjectT",
+      args: { table: "t_object_in_area",
+              projectCols: ["area", "ry_inside_obj"] }
+    },
+
+    # Custom table methods
+    { table: "t_node_start_obj",
+      method: "NodeStartObjectT",
+      args: {}
+    },
+    { table: "t_node_end_obj",
+      method: "NodeEndObjectT",
+      args: {}
+    },
+    { table: "t_follows_tc_tc",
+      method: "AreaAfterAreaInPathT",
+      args: { "areaUserTypes": ["g_area_track_circuit"]}
+    },
+    { table: "t_follows_tc_tc_transitive",
+      method: "AreaAfterAreaInPathTransitiveT",
+      args: { "areaUserTypes": ["g_area_track_circuit"]}
+    },
+    { table: "t_next_ordinal",
+      method: "OrdinalSuccessorT",
+      args: { "ordinalUserType": "g_ordinal"}
+    },
+    { table: "t_gts_route_iter",
+      method: "PathIntersectsIndexedAreaT",
+      args: { "ordinalUserType": "g_ordinal",
+              "areaUserTypes": ["g_area_track_circuit"] }
+    },
+    { table: "t_area_following_path",
+      method: "AreaAfterPathT",
+      args: {}
+    },
+    { table: "t_area_preceding_path",
+      method: "AreaBeforePathT",
+      args: {}
+    },
+    { table: "t_route_button",
+      method: "AttributeT",
+      args: {attribute: "route_button"}
+    },
+    { table: "t_crossover_point",
+      method: "AttributeT",
+      args: {attribute: "points"}
+    },
+    { table: "t_length",
+      method: "AttributeT",
+      args: {attribute: "Length",
+             integer: true}
+    },
+    { table: "t_advanced_starter",
+      method: "AttributeT",
+      args: {attribute: "is_advanced_starter",
+             boolean: true}},
+
+    { table: "t_home_signal",
+      method: "AttributeT",
+      args: {attribute: "is_home",
+             boolean: true}},
+
+    { table: "t_distances",
+      method: "AttributeT",
+      args: {attribute: "Distance",
+             integer: true}},
+
+    { table: "t_identifier",
+      method: "AttributeT",
+      args: {attribute: "ID",
+             integer: true}},
+
+    { table: "t_coplaced_tag",
+      method: "AttributeT",
+      args: {attribute: "coplaced_tag"}
+    },
+
+    { table: "in_crossover",
+      method: "FilterProjectT",
+      args: { table: "t_crossover_point",
+              projectCols: ["po"]
+            }
+    },
+    { table: "t_has_route_indicator_1",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_1", boolean: true } },
+    { table: "t_has_route_indicator_2",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_2", boolean: true } },
+    { table: "t_has_route_indicator_3",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_3", boolean: true } },
+    { table: "t_has_route_indicator_4",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_4", boolean: true } },
+    { table: "t_has_route_indicator_5",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_5", boolean: true } },
+    { table: "t_has_route_indicator_6",
+      method: "AttributeT",
+      args: { attribute: "has_route_indicator_6", boolean: true } },
+    { table: "t_is_automatic",
+      method: "AttributeT",
+      args: { attribute: "is_automatic", boolean: true } },
+    { table: "t_is_modified_semi_automatic",
+      method: "AttributeT",
+      args: { attribute: "is_modified_semi_automatic", boolean: true } },
+    { table: "t_is_semi_automatic",
+      method: "AttributeT",
+      args: { attribute: "is_semi_automatic", boolean: true } }
+
+  ]
+}
+

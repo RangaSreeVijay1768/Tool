@@ -1,0 +1,267 @@
+# This file is used to configure what PiSPEC instances to generate from
+# the entities in the railyard. A instantiation rule may look as follows:
+#
+#   { user-type: "g_track_circuit",
+#     instances: [
+#       { dest-type: "TRACK_CIRCUIT" },
+#       { dest-type: "TCI", filter: "has_tci", category: "tci" }
+#      ]
+#   }
+#
+# The example rule above states that (up to) two PiSPEC instances shall
+# be generated for each entity of the user type "g_track_circuit". One
+# instance of PiSPEC class TRACK_CIRCUIT, and one of type TCI. A TCI
+# instance will only be generated if the railyard entity is listed in
+# the filter table "has_tci". A negative filter, stating that an instance
+# should only be generated if the railyard entity is _not_ in the filter
+# table, can be specified by prepending a tilde (~) to the table name,
+# e.g. "~has_tci". Filters are optional.
+#   All entries but one in the "instances" list must have a category. The
+# entry without a "category" field is considered the main instance, and
+# will get the same name as the railyard entity itself. The others will
+# be named "<entity-name>@<category>". The category must be unique within
+# the "instances" list.
+#   It is OK to not generate any PiSPEC instances for a railyard entity.
+# In this case, the "instances" list is left empty.
+{
+  format: "LCF2Inst-cfg-2.0",
+  content: [
+    { user-type: "NodeUserType",
+      instances: [] },
+
+    { user-type: "g_location",
+      instances: [ {dest-type: "LOCATION"} ] },
+
+    { user-type: "g_line",
+      instances: [ {dest-type: "LINE"} ] },
+
+    { user-type: "g_route_button",
+      instances: [ {dest-type: "ROUTE_BUTTON"} ] },
+
+    { user-type: "g_shunt_route_button",
+      instances: [ {dest-type: "SHUNT_ROUTE_BUTTON"} ] },
+
+    { user-type: "g_shunt_name_route_button",
+      instances: [ {dest-type: "SHUNT_NAME_ROUTE_BUTTON"} ] },
+
+    { user-type: "g_overlap_end",
+      instances: [ ] },
+
+    # Signals
+
+    { user-type: "g_sig_ygy",
+      instances: [ {dest-type: "SIGNAL_YGY"} ] },
+
+    { user-type: "g_sig_ygyr",
+      instances: [ {dest-type: "SIGNAL_YGYR"} ] },
+    { user-type: "g_sig_ygyr_medium",
+      instances: [ {dest-type: "SIGNAL_YGYR"} ] },
+    { user-type: "g_sig_ygyr_long",
+      instances: [ {dest-type: "SIGNAL_YGYR"} ] },
+
+    { user-type: "g_sig_gyr",
+      instances: [ {dest-type: "SIGNAL_GYR"} ] },
+    { user-type: "g_sig_gyr_medium",
+      instances: [ {dest-type: "SIGNAL_GYR"} ] },
+    { user-type: "g_sig_gyr_long",
+      instances: [ {dest-type: "SIGNAL_GYR"} ] },
+
+    { user-type: "g_sig_gr",
+      instances: [ {dest-type: "SIGNAL_GR"} ] },
+
+    { user-type: "g_sig_yr",
+      instances: [ {dest-type: "SIGNAL_YR"} ] },
+    { user-type: "g_sig_yr_medium",
+      instances: [ {dest-type: "SIGNAL_YR"} ] },
+    { user-type: "g_sig_yr_long",
+      instances: [ {dest-type: "SIGNAL_YR"} ] },
+
+    { user-type: "g_sig_gr_ad",
+      instances: [ {dest-type: "SIGNAL_GR_AD"} ] },
+
+    { user-type: "g_sig_calling_on",
+      instances: [ {dest-type: "CALLING_ON"} ] },
+
+    { user-type: "g_sig_shunt_3",
+      instances: [ {dest-type: "SHUNT_SIGNAL_3"} ] },
+
+    { user-type: "g_sig_shunt_2",
+      instances: [ {dest-type: "SHUNT_SIGNAL_2"} ] },
+
+    # Tags
+
+    { user-type: "g_tag_signal_foot",
+      instances: [ {dest-type: "SIGNAL_FOOT_TAG"} ] },
+    { user-type: "g_tag_exit",
+      instances: [ {dest-type: "EXIT_TAG"} ] },
+    { user-type: "g_tag_normal",
+      instances: [ {dest-type: "NORMAL_TAG"} ] },
+    { user-type: "g_tag_normal_before_signal",
+      instances: [ {dest-type: "NORMAL_TAG"} ] },
+    { user-type: "g_tag_normal_tin_delimiting",
+      instances: [ {dest-type: "NORMAL_TAG"} ] },
+    { user-type: "g_tag_adjacent_line_left",
+      instances: [ {dest-type: "ADJACENT_LINE_TAG"} ] },
+    { user-type: "g_tag_adjacent_line_right",
+      instances: [ {dest-type: "ADJACENT_LINE_TAG"} ] },
+    { user-type: "g_tag_gate_left",
+      instances: [ {dest-type: "GATE_TAG"} ] },
+    { user-type: "g_tag_gate_right",
+      instances: [ {dest-type: "GATE_TAG"} ] },
+    { user-type: "g_tag_adjustment",
+      instances: [ {dest-type: "ADJUSTMENT_TAG"} ] },
+    { user-type: "g_tag_tin_discrimination",
+      instances: [ {dest-type: "TURNOUT_TAG"} ] },
+    { user-type: "g_stop_tag_left",
+      instances: [ {dest-type: "STOP_TAG"} ] },
+    { user-type: "g_stop_tag_right",
+      instances: [ {dest-type: "STOP_TAG"} ] },
+
+    # TINs
+
+    { user-type: "g_tin_section_fuchsia",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_pink",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_yellow",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_blue",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_green",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_orange",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_tin_section_teal",
+      instances: [ {dest-type: "TIN"} ] },
+    { user-type: "g_area_non_kavach",
+      instances: [ ] },
+
+    # Areas
+
+    { user-type: "g_block_section",
+      instances: [ {dest-type: "BLOCK_SECTION"} ] },
+    { user-type: "g_station_section",
+      instances: [ {dest-type: "STATION_SECTION"} ] },
+
+    # Other
+
+    { user-type: "g_distance_path",
+      instances: [ {dest-type: "DISTANCE_PATH"} ] },
+
+    { user-type: "g_area_track_circuit",
+      instances: [ {dest-type: "TRACK_CIRCUIT"} ] },
+
+    { user-type: "g_berthing_line_section",
+      instances: [ {dest-type: "TRACK_BERTHING_LINE_SECTION"} ] },
+
+    { user-type: "g_delim_track_circuit",
+      instances: [ {dest-type: "AREA_DELIM"} ] },
+
+    { user-type: "g_axle_counter",
+      instances: [ {dest-type: "AREA_DELIM"} ] },
+
+    { user-type: "g_obj_location",
+      instances: [ {dest-type: "LOCATION_OBJECT"} ] },
+
+    { user-type: "g_fouling_mark",
+      instances: [] },
+
+    { user-type: "g_direction",
+      instances: [ {dest-type: "DIRECTION"} ] },
+
+    { user-type: "g_point",
+      instances: [ {dest-type: "POINT"},
+        {dest-type: "POINT_LOGIC", filter: "~in_crossover", 
+         category: po_logic} ] },
+
+    { user-type: "g_cbi_area",
+      instances: [ {dest-type: "LOCATION"} ] },
+
+    { user-type: "g_ap_sig2sig",
+      instances: [ {dest-type: "APPROACH_PATH"} ] },
+
+    { user-type: "g_aps_sig2sig",
+      instances: [ {dest-type: "APPROACH_PATH_SHUNT"} ] },
+
+    { user-type: "g_sig2sig",
+      instances: [ {dest-type: "MAIN_ROUTE"} ] },
+
+    { user-type: "g_d_sig2sig",
+      instances: [ {dest-type: "DISTANT_PATH"} ] },
+
+    { user-type: "g_sh_sig2sig",
+      instances: [ {dest-type: "SHUNTING_ROUTE"} ] },
+
+    { user-type: "g_co_sig2sig",
+      instances: [ {dest-type: "CALLING_ON_ROUTE"} ] },
+
+    { user-type: "g_rt_path_set_path",
+      instances: [ {dest-type: "TRACK_CIRCUIT_PATH"} ] },
+
+    { user-type: "g_crossover",
+      instances: [ {dest-type: "CROSSOVER"},
+        {dest-type: "POINT_LOGIC", category: po_logic} ] },
+
+    { user-type: "g_ordinal",
+      instances: [ {dest-type: "ORDINAL"} ] },
+
+    { user-type: "g_level_crossing",
+      instances: [ {dest-type: "LEVEL_CROSSING"} ] },
+
+    { user-type: "g_level_crossing_track",
+      instances: [ {dest-type: "LEVEL_CROSSING_TRACK"} ] },
+
+    { user-type: "g_level_crossing_direction",
+      instances: [ {dest-type: "LEVEL_CROSSING_DIRECTION"} ] },
+
+    { user-type: "g_crank_handle",
+      instances: [ {dest-type: "CRANK_HANDLE"} ] },
+
+    { user-type: "g_stop_board",
+      instances: [ {dest-type: "STOP_BOARD"} ] },
+
+    { user-type: "g_dead_end",
+      instances: [ {dest-type: "DEAD_END"} ] },
+
+    { user-type: "g_line_number",
+      instances: [ ] },
+
+    { user-type: "g_bslb",
+      instances: [ {dest-type: "BSLB"} ] },
+
+    { user-type: "g_sand_hump",
+      instances: [ {dest-type: "SAND_HUMP"} ] },
+
+    { user-type: "g_vdu_panel",
+      instances: [ {dest-type: "VDU_PANEL"} ] },
+
+    { user-type: "g_position_arrow",
+      instances: [] },
+
+    { user-type: "g_station_boundary",
+      instances: [ {dest-type: "STATION_BOUNDARY"} ] },
+
+    { user-type: "g_distance_marker",
+      instances: [] },
+
+    { user-type: "g_point_indicator",
+      instances: [ {dest-type: "POINT_INDICATOR"} ] },
+
+    { user-type: "g_distance_label",
+      instances: [] },
+
+    { user-type: "g_line_arrow",
+      instances: [] },
+
+    { user-type: "g_arrow_right",
+      instances: [] },
+
+    { user-type: "g_arrow_left",
+      instances: [] },
+      
+    # End objects
+    { user-type: g_end_object,
+      instances: [  ] },
+  ]
+}
+

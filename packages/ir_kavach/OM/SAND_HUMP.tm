@@ -1,0 +1,5 @@
+class SAND_HUMP {
+inherit DIRECTED_OBJECT DISTANCE_OBJECT;
+
+
+}
